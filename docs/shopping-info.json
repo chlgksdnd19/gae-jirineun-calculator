@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T03:20:01Z",
+  "updatedAt": "2026-11-29T02:09:18Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 9,
-      "checkedAt": "2026-11-28T03:20:01Z",
+      "checkedAt": "2026-11-29T02:09:18Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
       "fashionCount": 160
     },
     "lotte": {
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-11-28T03:20:01Z",
+      "checkedAt": "2026-11-29T02:09:18Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
-      "fashionCount": 235
+      "fashionCount": 236
     },
     "shinsegae": {
       "ok": true,
       "count": 5,
-      "checkedAt": "2026-11-28T03:20:01Z",
+      "checkedAt": "2026-11-29T02:09:18Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
-      "fashionCount": 269
+      "fashionCount": 267
     }
   },
   "items": [
@@ -211,7 +211,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[나이키] 11월 정기세일 Promotion",
-      "summary": "롯데백화점 공식 행사",
+      "summary": "더욱 다양한 제품들을 특별한 할인 혜택으로 만나보세요! · 의류&신발 UP TO 30% * 정상 소비자가 기준 *일부 품목이 제외 될 수 있습니다. 기간 : 26.11.16(월)~26.11.29(일)",
       "location": "백화점 김포공항점 · 쇼핑몰 · GF 본매장",
       "period": "11.16(월) ~ 11.29(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573250&ch=shopnow",
@@ -226,7 +226,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[나이키] 11월 특별 할인 프로모션",
-      "summary": "의류&신발 UP TO 30% * 정상 소비자가 기준 * 일부 품목이 제외될 수 있습니다. * 기간 : 26.11.16(월)~26.11.29(일) * 문의 : 02-2164-5489",
+      "summary": "롯데백화점 공식 행사",
       "location": "백화점 영등포점 · 7F 본매장",
       "period": "11.16(월) ~ 11.29(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574528&ch=shopnow",
@@ -241,7 +241,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[나이키] 26 F/W 할인 프로모션",
-      "summary": "26 F/W 신상품 10%~30% ※할인율은 최초 판매가 기준입니다",
+      "summary": "롯데백화점 공식 행사",
       "location": "아울렛 고양터미널점 · 4F 본매장",
       "period": "11.12(목) ~ 11.29(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000560032&ch=shopnow",
@@ -361,7 +361,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[나이키] 신발 특가 제안전",
-      "summary": "롯데백화점 공식 행사",
+      "summary": "ㆍ시즌오프상품중 선별하여 특가를 제안하는 프로모션입니다. ㆍ한시적으로 진행되는 프로모션으로, 지난 결제건에 대해서는 재 결제 및 합산 불가합니다 ㆍ리조트쿠폰 등 타 프로모션과는 중복사용이 불가합니다 ㆍ매장방문 구매고객님들께 드리는 프로모션으로 유선상 및 기타결제(AS차액결제 등)는 혜택에서 제외됩니다. · 💚 이월 상품 특가 신발 ZONE 에서는 49,000 ~ 119,000원 균일가 특별 할인전을 진행중 입니다. 📍그외 다양한 상품도 같이 만나보세요! 많은 관심 부탁드리겠습니다. ※ 한정 물량 소진시까지 ※ 타 할인 행사와 중복할인 불가",
       "location": "아울렛 부여점 · 2F 본매장",
       "period": "11.26(목) ~",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575347&ch=shopnow",
@@ -436,7 +436,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[나이키] 최대 30% 추가할인",
-      "summary": "전제품 구매시 30% 추가할인",
+      "summary": "롯데백화점 공식 행사",
       "location": "아울렛 이시아폴리스점 · 1F 본매장",
       "period": "11.23(월) ~ 11.29(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573403&ch=shopnow",
@@ -481,7 +481,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[나이키]할인 프로모션",
-      "summary": "롯데백화점 공식 행사",
+      "summary": "2개 구매시 10% 할인 3개 구매시 20% 할인 ★ 다운·패딩 추가 할인 포함 ★ **일부 품목 제외** · 다운. 패딩 20% ~ 30% 할인",
       "location": "백화점 중동점 · 7F 본매장",
       "period": "11.27(금) ~ 11.29(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574962&ch=shopnow",
@@ -557,7 +557,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[아디다스] 본매장 추가할인 프로모션",
-      "summary": "롯데백화점 공식 행사",
+      "summary": "① [11/17 ~ 12/7] - 제품 2개 구매 시 추가 20% 할인 ② [11/20 ~ 11/30] - 제품 3개 구매 시 추가 30% 할인",
       "location": "프리미엄 아울렛 김해점 · 본관 1F 아디다스 본매장",
       "period": "11.17(화) ~ 12.7(월)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573706&ch=shopnow",
@@ -647,7 +647,7 @@
       "brand": "lotte",
       "category": "discount",
       "title": "[아디다스]블프데이! 30% 추가할인",
-      "summary": "2026년 마지막 할인 혜택!! 블랙 프라이데이 아디다스 오리지널, 퍼포먼스 30%~10% + 30% 추가 할인 ※ 일부 품목 제외",
+      "summary": "롯데백화점 공식 행사",
       "location": "아울렛 서울역점 · 2F 본매장",
       "period": "11.9(월) ~ 12.2(수)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572582&ch=shopnow",
@@ -5508,20 +5508,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000574905",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[여성패션] 겨울 인기상품 특집전",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 미아점 · B1 이벤트홀",
-      "period": "11.26(목) ~ 11.28(토)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574905&ch=shopnow",
-      "imageUrl": "https://minfo.lotteshopping.com/content/news/202611/SNM00000000000574905/20261123095105658_4.jpeg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000575390",
       "brand": "lotte",
       "category": "shopping",
@@ -5844,6 +5830,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000566426",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[피레넥스] 프리미엄 패딩 Pop-Up",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 잠실점 · 백화점 · 3F 본매장",
+      "period": "26.10.16(금) ~ 27.2.28(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000566426&ch=shopnow",
+      "imageUrl": "https://minfo.lotteshopping.com/content/news/202610/SNM00000000000566426/20261014162505118_5.jpeg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000570406",
       "brand": "lotte",
       "category": "shopping",
@@ -5881,6 +5881,20 @@
       "period": "11.27(금) ~ 12.3(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575044&ch=shopnow",
       "imageUrl": "https://minfo.lotteshopping.com/content/news/202009/CNT00000000000008887/20200903152112573_3.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000573881",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "아우터 득템 찬스!! 연말[아우터 FESTA]",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광주점 · 6F 본매장",
+      "period": "11.23(월) ~ 12.6(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573881&ch=shopnow",
+      "imageUrl": "https://minfo.lotteshopping.com/content/news/202611/SNM00000000000573881/20261117164912898_3.jpeg",
       "topics": [
         "fashion"
       ]
@@ -6007,20 +6021,6 @@
       "period": "2026.11.06(금) - 2026.11.29(일)",
       "sourceUrl": "https://deptmapp.shinsegae.com/shopping/view.do?mainCd=02&pageLink=%2Fcms12%2FSC00010%2Finfo%2Fshopping%2Fbrndsingle%2F8679478_4597.txt&contentDtlCd=01&contentId=8679478&storeCd=SC00010&brandCd=UB0000073",
       "imageUrl": "https://deptmapp.shinsegae.com/cms12/SC00010/info/shopping/brndsingle/__icsFiles/afieldfile/2026/11/14/uHnHdpBda5nG.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "shinsegae-shopping-SC00011-8664839",
-      "brand": "shinsegae",
-      "category": "shopping",
-      "title": "[BTY 파퓸스] 베스트 상품 제안",
-      "summary": "CEO파퓸스 · CEO파퓸스 · 신세계 공식 쇼핑정보",
-      "location": "김해점 · 백화점 · 1층",
-      "period": "2026.11.20(금) - 2026.11.28(토)",
-      "sourceUrl": "https://deptmapp.shinsegae.com/shopping/view.do?mainCd=02&pageLink=%2Fcms12%2FSC00011%2Finfo%2Fshopping%2Fbrndsingle%2F8664839_4617.txt&contentDtlCd=01&contentId=8664839&storeCd=SC00011&brandCd=UB0000009",
-      "imageUrl": "https://deptmapp.shinsegae.com/cms12/SC00011/info/shopping/brndsingle/__icsFiles/afieldfile/2026/10/29/DkquHLGSUBBa.jpg",
       "topics": [
         "fashion"
       ]
@@ -8835,20 +8835,6 @@
       "period": "2026.11.27(금) - 2026.12.03(목)",
       "sourceUrl": "https://deptmapp.shinsegae.com/shopping/view.do?mainCd=02&pageLink=%2Fcms12%2FSC00006%2Finfo%2Fshopping%2Fbrndsingle%2F8689957_4514.txt&contentDtlCd=01&contentId=8689957&storeCd=SC00006&brandCd=UB0002015",
       "imageUrl": "https://deptmapp.shinsegae.com/cms12/SC00006/info/shopping/brndsingle/__icsFiles/afieldfile/2026/11/24/wd7Ieg42PO4I.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "shinsegae-shopping-SC00060-8684768",
-      "brand": "shinsegae",
-      "category": "shopping",
-      "title": "[튜더] TUDOR의 2026 홀리데이 시계 셀렉션을 만나보세요",
-      "summary": "튜더 · 튜더 · 신세계 공식 쇼핑정보",
-      "location": "Art&Science · 백화점 · 1층",
-      "period": "2026.11.14(토) - 2026.11.28(토)",
-      "sourceUrl": "https://deptmapp.shinsegae.com/shopping/view.do?mainCd=02&pageLink=%2Fcms12%2FSC00060%2Finfo%2Fshopping%2Fbrndsingle%2F8684768_5321.txt&contentDtlCd=01&contentId=8684768&storeCd=SC00060&brandCd=UB0005567",
-      "imageUrl": "https://deptmapp.shinsegae.com/cms12/SC00060/info/shopping/brndsingle/__icsFiles/afieldfile/2026/11/16/B0WF6gQAA2KI.jpg",
       "topics": [
         "fashion"
       ]
