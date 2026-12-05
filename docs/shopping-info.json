@@ -1,26 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T10:40:42Z",
+  "updatedAt": "2026-12-05T02:55:27Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
-      "ok": true,
-      "count": 8,
-      "checkedAt": "2026-12-04T10:40:42Z",
+      "ok": false,
+      "count": 139,
+      "checkedAt": "2026-12-05T02:55:27Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
-      "fashionCount": 131
+      "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
+      "fashionCount": 131,
+      "fashionMessage": "지점별 패션 쇼핑뉴스를 찾지 못했습니다"
     },
     "lotte": {
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-04T10:40:42Z",
+      "checkedAt": "2026-12-05T02:55:27Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
-      "fashionCount": 226
+      "fashionCount": 223
     },
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-04T10:40:42Z",
+      "checkedAt": "2026-12-05T02:55:27Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -1842,20 +1844,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000574593",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[드파운드] 26 F/W Up To 30%-50%",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 평촌점 · 2F 본매장",
-      "period": "11.20(금) ~",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574593&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000491371",
       "brand": "lotte",
       "category": "discount",
@@ -2419,7 +2407,7 @@
       "id": "lotte-THK00000000000127462",
       "brand": "lotte",
       "category": "discount",
-      "title": "[주방식기/홈패션] 단일 7%",
+      "title": "[주방식기/홈패션] 단일 10%",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 본점 · 백화점 · 모바일 참여",
       "period": "12.4(금) ~ 12.6(일)",
@@ -4096,20 +4084,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000574385",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[내셔널지오그래픽키즈] 신학기 가방 제안",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 상인점 · 5F 본매장",
-      "period": "11.27(금) ~ 12.31(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574385&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000576465",
       "brand": "lotte",
       "category": "shopping",
@@ -4356,20 +4330,6 @@
       "location": "백화점 포항점 · 7F 점행사장",
       "period": "12.4(금) ~ 12.10(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578908&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000574444",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[리틀그라운드] 신학기 가방 제안",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 상인점 · 5F 본매장",
-      "period": "11.27(금) ~ 12.31(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574444&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
