@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T05:50:41Z",
+  "updatedAt": "2026-12-10T09:42:50Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-09T05:50:41Z",
+      "checkedAt": "2026-12-10T09:42:50Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
-      "fashionCount": 110
+      "fashionCount": 133
     },
     "lotte": {
       "ok": true,
       "count": 29,
-      "checkedAt": "2026-12-09T05:50:41Z",
+      "checkedAt": "2026-12-10T09:42:50Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
-      "fashionCount": 196
+      "fashionCount": 291
     },
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-09T05:50:41Z",
+      "checkedAt": "2026-12-10T09:42:50Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -29,17 +29,63 @@
   },
   "items": [
     {
-      "id": "hyundai-E7702612518691",
+      "id": "hyundai-E7802612519334",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "[ 나이키 팩토리 스토어 ] 12월 시즌오프 프로모션",
+      "summary": "시즌 오프 최대 70% 할인 · 전 제품 추가 20% 할인",
+      "location": "현대아울렛 SPACE1 · 나이키 팩토리",
+      "period": "2026.12.10 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612519334&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/04/ca93f143-a53f-4728-9713-4c1ef425ff6b.jpg",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "hyundai-E7702612519815",
       "brand": "hyundai",
       "category": "discount",
       "title": "[ 아디다스 팩토리 ] 최대 30% 추가 할인",
       "summary": "30% 추가 할인 · [ 아디다스 팩토리 ] 최대 30% 추가 할인",
       "location": "현대아울렛 대전점 · 본매장",
-      "period": "2026.12.03 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612518691&category=event&page=1&branchCd=B00177000",
+      "period": "2026.12.10 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612519815&category=event&page=1&branchCd=B00177000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/9265e3f7-d72e-43c1-a264-9f9f5640aa40.jpg",
       "topics": [
         "fashion",
+        "adidas"
+      ]
+    },
+    {
+      "id": "hyundai-E7702612519812",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "[나이키 팩토리스토어] 12월 SEASON OFF 프로모션",
+      "summary": "20% 추가 할인 · 최대 70% 할인",
+      "location": "현대아울렛 대전점 · 본매장",
+      "period": "2026.12.10 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612519812&category=event&page=1&branchCd=B00177000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/a39b7648-9d4d-418d-8fde-f6c88b0e9dd0.jpg",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "hyundai-E4502612520290",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "금주의 특가 상품 : 나이키 & 아디다스",
+      "summary": "영패션 윈터 아우터 & 패션 아이템 특가전",
+      "location": "킨텍스점 · 해당 매장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612520290&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/11/6034b886-af8a-41f2-9148-686e44059e12.jpg",
+      "topics": [
+        "fashion",
+        "nike",
         "adidas"
       ]
     },
@@ -74,6 +120,66 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579622",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 10~30% Special Sale",
+      "summary": "① 10~30% SALE(일부품목제외 | 12.10~12.27) ② 30｜60｜100만원이상 구매시 3｜6｜10만원 롯데모바일상품권 증정(12.11~12.13)",
+      "location": "백화점 대구점 · 7F 본매장",
+      "period": "12.10(목) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579622&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580203",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 12월 Promotion",
+      "summary": "대표 품목 / 정상가 기준 입니다. 다양한 품목 할인 판매 중입니다.",
+      "location": "백화점 포항점 · 5F 본매장",
+      "period": "12.10(목) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580203&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579251",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 12월 본매장 추가할인 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 김해점 · 신관 1F 나이키팩토리스토어 본매장",
+      "period": "12.10(목) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579251&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579773",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] Special SALE 10~30%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 센텀시티점 · 5F 본매장",
+      "period": "12.10(목) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579773&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000578733",
       "brand": "lotte",
       "category": "discount",
@@ -89,14 +195,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576852",
+      "id": "lotte-SNM00000000000552688",
       "brand": "lotte",
       "category": "discount",
-      "title": "[나이키] 다운 30% 할인",
-      "summary": "- 일부 품목 제외 - 타 프로모션 중복 적용 불가 - 이전 결제건 참여 불가",
-      "location": "백화점 동탄점 · 5F 본매장",
+      "title": "[나이키] 다운점퍼 30% Off",
+      "summary": "· 특가 상품 , 용품 제외 · 프로모션 이전 결제건 재결제 및 교환 불가",
+      "location": "백화점 구리점 · 6F 본매장",
       "period": "12.4(금) ~ 12.31(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576852&ch=shopnow",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000552688&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion",
@@ -134,6 +240,96 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579494",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 시즌오프 최대 70%ㅣ전제품 20%추가할인",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 파주점 · Sports Ville 1F 본매장",
+      "period": "12.10(목) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579494&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000552768",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 신상 슈즈/의류 10~30%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동래점 · 5F 본매장",
+      "period": "12.10(목) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000552768&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580071",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 의류 최대30% 시즌오프&할인",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동탄점 · 5F 본매장",
+      "period": "12.11(금) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580071&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000493561",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 전 제품 20% | 일부품목 최대 70%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 기흥점 · B2 본매장",
+      "period": "12.10(목) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000493561&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579323",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 추가할인",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 이천점 · Sports Ville 1F 본매장",
+      "period": "12.10(목) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579323&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580138",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[나이키] 할인 프로모션",
+      "summary": "■ UP TO 70% ■ 전 제품 추가 20% Off - 최초 판매가격 기준, 일부품목이 제외될 수 있습니다. 상기 혜택은 중복 적용이 불가 합니다. (용품 제외)",
+      "location": "아울렛 청주점 · 1F 본매장",
+      "period": "12.10(목) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580138&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
       "id": "lotte-THK00000000000126089",
       "brand": "lotte",
       "category": "discount",
@@ -146,6 +342,51 @@
       "topics": [
         "fashion",
         "nike",
+        "adidas"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579742",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[스포츠] [나이키] 의류 시즌오프 30%",
+      "summary": "① 나이키 의류 시즌 오프 30% 기간 : 12/11~12/31 ② 복수 구매 시 10% 추가 할인 기간 : 12/11~12/13 *용품 제외, 타 프로모션 중복 적용 가능",
+      "location": "백화점 안산점 · 본관 6F 본매장",
+      "period": "12.11(금) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579742&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579957",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[스포츠] 나이키 Special Sale 10~30%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 5F 본매장",
+      "period": "12.10(목) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579957&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000560033",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[아디다스] 26 F/W Season Off",
+      "summary": "※할인율은 최초 판매가 기준입니다",
+      "location": "아울렛 고양터미널점 · 4F 본매장",
+      "period": "12.11(금) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000560033&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
         "adidas"
       ]
     },
@@ -165,6 +406,21 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000580128",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[아디다스] Renewal Open",
+      "summary": "20만원이상 구매시 5% 모바일 상품권 증정(최대 1만원) (12/11~20, 선착순)",
+      "location": "백화점 청량리점 · 백화점 · 6F 본매장",
+      "period": "12.11(금) OPEN",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580128&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000578921",
       "brand": "lotte",
       "category": "discount",
@@ -173,6 +429,36 @@
       "location": "프리미엄 아울렛 김해점 · 본관 1F 아디다스 본매장",
       "period": "26.12.3(목) ~ 27.1.7(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578921&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000576123",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[아디다스] 스페셜 Pop-Up",
+      "summary": "▷ [11/20~30] 2개 이상 구매시 추가 30% 할인",
+      "location": "프리미엄 아울렛 김해점 · 신관 2F 특설행사장 (콜핑 매장 옆)",
+      "period": "11.20(금) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576123&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580165",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[아디다스] 스페셜팝업/ 2개 구매시 30% 추가할인",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 파주점 · 패션빌 1F 팝업그라운드2",
+      "period": "12.10(목) ~ 12.30(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580165&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion",
@@ -225,6 +511,21 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000580196",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[아디다스] 추가할인 프로모션",
+      "summary": "의류, 신발, 액세서리 구분 없이 2개 이상 구매하시면 추가 30% 할인 혜택을 드립니다!",
+      "location": "프리미엄 아울렛 이천점 · Sports Ville 1F 본매장",
+      "period": "26.12.10(목) ~ 27.1.7(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580196&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000577017",
       "brand": "lotte",
       "category": "discount",
@@ -233,6 +534,21 @@
       "location": "아울렛 청주점 · 3F 본매장",
       "period": "26.12.1(화) ~ 27.1.7(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577017&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579243",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[아디다스] ADIZERO 러닝화 신상 입고 및 재입고",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 포항점 · 5F 본매장",
+      "period": "12.5(토) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579243&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion",
@@ -270,6 +586,20 @@
       ]
     },
     {
+      "id": "hyundai-E2602612520192",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "CK진&언더웨어 시즌 오프 최대 30%",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 해당 매장",
+      "period": "2026.12.10",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2602612520192&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/ba69e3a7-481d-4c9e-abc6-c6148065e3e9.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E7602610512216",
       "brand": "hyundai",
       "category": "discount",
@@ -284,43 +614,57 @@
       ]
     },
     {
-      "id": "hyundai-E1102612518597",
+      "id": "hyundai-E7802612520334",
       "brand": "hyundai",
       "category": "discount",
-      "title": "Winter 영캐주얼 최대 60% & 균일가전",
-      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
-      "location": "미아점 · 지하 1층 대행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612518597&category=event&page=1&branchCd=B00141000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/09b03d9e-da7c-49b3-a2ff-cbabd1813595_02.png",
+      "title": "[ 뉴발란스 팩토리 ] 12월 스페셜 프로모션",
+      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "location": "현대아울렛 SPACE1 · 뉴발란스 팩토리",
+      "period": "2026.12.11 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520334&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/4a4b3057-bb3c-4bb1-bd0d-2f6d5262dbb4.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518900",
+      "id": "hyundai-E7802612520370",
       "brand": "hyundai",
       "category": "discount",
       "title": "[ 동우 모피 ] 스페셜 프로모션",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
       "location": "현대아울렛 SPACE1 · 이벤트플라자",
-      "period": "2026.12.04 ~ 2026.12.27",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518900&category=event&page=1&branchCd=B00178000",
+      "period": "2026.12.11 ~ 2026.12.27",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520370&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/18/2703aa9a-677c-48c4-8a23-9e7c2ca3fec6.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518633",
+      "id": "hyundai-E7802612519826",
       "brand": "hyundai",
       "category": "discount",
-      "title": "[ 바버 ] 겨울 아이템/왁스자켓 할인전 UP TO 60% OFF",
+      "title": "[ 미니도우 ] 아동의류 특가전",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
-      "location": "현대아울렛 SPACE1 · 푸드스퀘어 옆 행사장",
-      "period": "2026.12.04 ~ 2026.12.13",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518633&category=event&page=1&branchCd=B00178000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202610/04/878d8090-88f6-4f36-976f-4aef209c5a36.jpg",
+      "location": "현대아울렛 SPACE1 · 테팔매장앞 행사장",
+      "period": "2026.12.14 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612519826&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/05164e9c-f084-491e-9671-1246acbfc299.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7802612520047",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "[ 브룩스브라더스 ] F/W 시즌오프 UP TO 30% OFF",
+      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "location": "현대아울렛 SPACE1 · 본매장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520047&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/e2756862-7e53-4c6c-9f30-7140acb9626a.jpg",
       "topics": [
         "fashion"
       ]
@@ -340,85 +684,99 @@
       ]
     },
     {
-      "id": "hyundai-E7802611518170",
+      "id": "hyundai-E7802612519776",
       "brand": "hyundai",
       "category": "discount",
-      "title": "[ 아웃도어 ] 아우터 특가전 최대 60% OFF",
+      "title": "[ 아웃도어 ] 윈터 아우터 특가전 최대 70% OFF",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
       "location": "현대아울렛 SPACE1 · 컬럼비아 옆 행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802611518170&category=event&page=1&branchCd=B00178000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/23/deb5c259-8c01-49d5-9e92-ee747b019cab.jpg",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612519776&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/2fb75ab5-9380-4e2d-b5e5-3caf5bd65710_02.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518627",
+      "id": "hyundai-E7802612519809",
       "brand": "hyundai",
       "category": "discount",
-      "title": "[ 올젠 ] F/W 얼리 클리어런스 UP TO 75% OFF",
+      "title": "[ 앤드지 ] 윈터 아우터 세일전",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
-      "location": "현대아울렛 SPACE1 · 갤럭시 옆 행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518627&category=event&page=1&branchCd=B00178000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202610/20/63ad3987-b45d-4923-8fdf-29985ab902ed.jpg",
+      "location": "현대아울렛 SPACE1 · 준지 옆 행사장",
+      "period": "2026.12.14 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612519809&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/fb315777-dffb-4cd7-9b0d-7f151607222b.png",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518944",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "[ 이새 ] FW 아우터/잡화 특가전",
-      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
-      "location": "현대아울렛 SPACE1 · 이벤트 플라자",
-      "period": "2026.12.07 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518944&category=event&page=1&branchCd=B00178000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/e33adbc0-d813-4909-9018-f33de3207163.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7802612518896",
+      "id": "hyundai-E7802612520364",
       "brand": "hyundai",
       "category": "discount",
       "title": "[ 진도 모피 ] 스페셜 프로모션",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
       "location": "현대아울렛 SPACE1 · 이벤트플라자",
-      "period": "2026.12.04 ~ 2026.12.27",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518896&category=event&page=1&branchCd=B00178000",
+      "period": "2026.12.11 ~ 2026.12.27",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520364&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/19/4901e2bf-a833-4e4b-805b-b2bb3976073d.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518886",
+      "id": "hyundai-E7802612519780",
       "brand": "hyundai",
       "category": "discount",
       "title": "[ 컬럼비아 ] 26 F/W 정상상품 40% SEASON OFF!",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
-      "location": "현대아울렛 SPACE1 · 해당 매장",
-      "period": "2026.12.03 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518886&category=event&page=1&branchCd=B00178000",
+      "location": "현대아울렛 SPACE1 · ABC마트 앞 행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612519780&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/02/3a46a9d3-73a4-4f3a-889b-9380bc6aa6d1_02.png",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518890",
+      "id": "hyundai-E7802612520029",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "[ 케네스레이디 특가전 ] UP TO 70%OFF",
+      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "location": "현대아울렛 SPACE1 · 아디다스옆 행사장",
+      "period": "2026.12.14 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520029&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/08/8711883f-0656-424f-850f-68e8e34c2f3e.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7802612520358",
       "brand": "hyundai",
       "category": "discount",
       "title": "[ 프리미엄 패딩 팝업 ] 듀베티카 UP TO 50% OFF",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
       "location": "현대아울렛 SPACE1 · 휴고보스 매장 옆 행사장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518890&category=event&page=1&branchCd=B00178000",
+      "period": "2026.12.11",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520358&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/25a28f7e-8ecb-4bcc-86a9-8826dbdef7f3.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612520405",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "[POP-UP STORE] 오우오 26FW 특가전",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 4층 행사장",
+      "period": "2026.12.04 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612520405&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/10/9dff4b52-7382-4aee-ab0f-3103a1507022.png",
       "topics": [
         "fashion"
       ]
@@ -438,56 +796,42 @@
       ]
     },
     {
-      "id": "hyundai-E7802612518922",
+      "id": "hyundai-E7802612520342",
       "brand": "hyundai",
       "category": "discount",
-      "title": "[모조에스핀] F/W 시즌오프",
+      "title": "[미샤/모조에스핀] FW 시즌오프",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
       "location": "현대아울렛 SPACE1 · 본매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518922&category=event&page=1&branchCd=B00178000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/856440fb-69ba-46e7-b6cb-a38c0c81c92d.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7802612518872",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "[미샤] F/W 시즌오프",
-      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
-      "location": "현대아울렛 SPACE1 · 본매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518872&category=event&page=1&branchCd=B00178000",
+      "period": "2026.12.11",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520342&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/4d7409d1-f25a-4680-8d90-7e2f592ce0b4.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518931",
+      "id": "hyundai-E7802612520380",
       "brand": "hyundai",
       "category": "discount",
       "title": "[바바패션] FW 멤버십 프로모션",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
       "location": "현대아울렛 SPACE1 · 해당 매장",
-      "period": "2026.12.04 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518931&category=event&page=1&branchCd=B00178000",
+      "period": "2026.12.11 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520380&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/27/466abf23-b11b-4859-b75e-38515c008e3e_02.png",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7802612518904",
+      "id": "hyundai-E7802612520340",
       "brand": "hyundai",
       "category": "discount",
-      "title": "[비이커] FW 시즌오프",
+      "title": "[비이커/톰그레이하운드] FW 시즌오프",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
-      "location": "현대아울렛 SPACE1 · 본매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518904&category=event&page=1&branchCd=B00178000",
+      "location": "현대아울렛 SPACE1 · 해당 매장",
+      "period": "2026.12.11",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520340&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/01/abe020f5-67f8-4a7c-ac68-47cb10327862.jpg",
       "topics": [
         "fashion"
@@ -522,141 +866,57 @@
       ]
     },
     {
-      "id": "hyundai-E7802612518911",
+      "id": "hyundai-E2902612519842",
       "brand": "hyundai",
       "category": "discount",
-      "title": "[톰그레이하운드] F/W 시즌오프",
-      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
-      "location": "현대아울렛 SPACE1 · 본매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518911&category=event&page=1&branchCd=B00178000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/02/23986a3f-b720-4449-a476-0343f8c30d01.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518305",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "골프 & 아웃도어 특가전 내셔널지오그래픽",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 대행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518305&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/20/8e486008-8ebd-4527-8c4a-cc6dc31522e4_02.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518309",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "골프 & 아웃도어 특가전 노스페이스",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 대행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518309&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/3ca24c13-cf54-496c-8ebc-c8d106ae4b56.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518051",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "골프 & 아웃도어 특가전 디스커버리",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 대행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518051&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/11/fc533b07-dc42-4edd-a401-d113562a86ea.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518050",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "골프 & 아웃도어 특가전 테일러메이드",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 대행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518050&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/01/fc547bb7-0809-4886-bf2c-204c25a6de95_02.png",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518311",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "골프 & 아웃도어 특가전 헤지스 골프",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 대행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518311&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202202/19/789f2e80-69cf-49a6-9988-b382f584357a_02.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E1102611518522",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "골프 겨울상품 특가전 볼빅",
-      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
-      "location": "신촌점 · 본관 7층 행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102611518522&category=event&page=1&branchCd=B00127000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/10/ef34c47d-b8ed-475a-a178-d0e330d5274f.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7402612518661",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "골프존마켓 홀리데이 프로모션",
-      "summary": "현대백화점 현대아울렛 송도점 공식 쇼핑뉴스",
-      "location": "현대아울렛 송도점 · 본매장",
-      "period": "2026.12.03 ~ 2026.12.27",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7402612518661&category=event&page=1&branchCd=B00174000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202412/27/c84d5ba1-1302-4a6a-88de-d2df543e4f51.png",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E2902612518588",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "노스페이스 & 네파 겨울 아우터 대전 UP TO 60%",
+      "title": "골프존 특가 상품 제안",
       "summary": "현대백화점 울산점 공식 쇼핑뉴스",
-      "location": "울산점 · Active Stage",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2902612518588&category=event&page=1&branchCd=B00129000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/72324b1f-e66a-447a-af55-a888f11424e8.jpg",
+      "location": "울산점 · 본매장",
+      "period": "2026.12.07 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2902612519842&category=event&page=1&branchCd=B00129000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202303/09/2c634605-db0f-4a90-b29f-69d66b355b4a_02.png",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7502611518106",
+      "id": "hyundai-E4502612520281",
       "brand": "hyundai",
       "category": "discount",
-      "title": "디스커버리 겨울 아우터 특가전",
+      "title": "금주의 특가 상품 제안 : 아웃도어 아우터",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 해당 매장",
+      "period": "2026.12.11 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612520281&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/3347854b-5363-42d8-b055-931dc6e39cde.jpeg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7502612520140",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "남성패션 아우터 특가전",
       "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 야외 행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502611518106&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/1f9d38e8-1a43-4309-98ac-e4eb0ebe13da.jpg",
+      "location": "현대아울렛 가든파이브점 · 아울렛관 4층 행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612520140&category=event&page=1&branchCd=B00175000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/16/af11da73-e44d-4a6e-933a-732f188fed2f_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612519852",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "럭셔리 여성 아우터 클리어런스 특가전",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 5층 행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519852&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/8dfe71c6-7f1a-4b88-a81c-b7dd5b4c4e63.jpg",
       "topics": [
         "fashion"
       ]
@@ -676,42 +936,84 @@
       ]
     },
     {
-      "id": "hyundai-E7502612518879",
+      "id": "hyundai-E4702612519926",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "맨즈 캐주얼 연합 특가전 지이크ㅣ파렌ㅣ올젠",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519926&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/dd945852-e26d-4456-9b2b-cdc788466bf2.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4702612519925",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "맨즈 캐주얼 연합 특가전 헤지스ㅣ앤드지",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519925&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/cd0c134c-734c-4bdd-b5fc-56da27cc2d48.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7502612519597",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "무냐무냐/아이러브제이 유아동 겨울의류 특가전 UP TO 40% OFF",
+      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
+      "location": "현대아울렛 가든파이브점 · 몰관 4층 행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612519597&category=event&page=1&branchCd=B00175000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/06/0d098f32-f6ce-4a91-bb7e-41d4e739f6d2.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612519943",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "미리 크리스마스! 패션 선물 특가",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 3층 행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519943&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/08/ef4f79fb-e97a-4ae5-ba8a-a770e80fa692.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7502612519627",
       "brand": "hyundai",
       "category": "discount",
       "title": "박홍근홈패션 인기상품 특가전 UP TO 50% OFF",
       "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
       "location": "현대아울렛 가든파이브점 · 몰관 1층 팝업행사장",
-      "period": "2026.12.07 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612518879&category=event&page=1&branchCd=B00175000",
+      "period": "2026.12.11 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612519627&category=event&page=1&branchCd=B00175000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/ac89930d-aec2-4524-a8c8-fc70909603e6.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7302612518818",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "블랙야크 아우터 특가대전",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 팝업존",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612518818&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/23/a08d8489-f30b-4674-be9e-3bb2db2566c1_02.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7702612518593",
+      "id": "hyundai-E7702612520254",
       "brand": "hyundai",
       "category": "discount",
       "title": "빈폴 종합관 FW 특가전",
       "summary": "현대백화점 현대아울렛 대전점 공식 쇼핑뉴스",
       "location": "현대아울렛 대전점 · 본매장",
       "period": "2026.12.04 ~ 2026.12.17",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612518593&category=event&page=1&branchCd=B00177000",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612520254&category=event&page=1&branchCd=B00177000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/19/4495b54e-d029-4121-bb41-2922125788bf_02.jpeg",
       "topics": [
         "fashion"
@@ -732,29 +1034,57 @@
       ]
     },
     {
-      "id": "hyundai-E7302612518819",
+      "id": "hyundai-E1102612519741",
       "brand": "hyundai",
       "category": "discount",
-      "title": "아이더 아우터 특가대전",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 팝업존",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612518819&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/23/deb5c259-8c01-49d5-9e92-ee747b019cab.jpg",
+      "title": "여성 F/W 데일리 아이템 특가전",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 4층 카페 앞 행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519741&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/17/fcf78c26-4657-468e-906d-e5674b678cc0_02.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E1102611518537",
+      "id": "hyundai-E1102612519740",
       "brand": "hyundai",
       "category": "discount",
-      "title": "여성 디자이너 FW 클리어런스 특가전",
+      "title": "여성 겨울 패션 특가전",
       "summary": "현대백화점 천호점 공식 쇼핑뉴스",
-      "location": "천호점 · 지하1층 대행사장",
-      "period": "2026.12.07 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102611518537&category=event&page=1&branchCd=B00126000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/30/5b94d888-82b4-42e6-b6b7-9ba3640889e3.jpg",
+      "location": "천호점 · 4층 꼬메띠 앞 행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519740&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/08/ce35b69d-debb-475c-a651-22ef302e2d0f.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612519865",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "여성 디자이너 & 모피 미리 크리스마스 특가전",
+      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
+      "location": "미아점 · 지하 1층 대행사장",
+      "period": "2026.12.14 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519865&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/80e44269-7985-456b-8cd9-4d3356eb4a3b.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7502612519538",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "여성캐주얼 특가 제안 UP TO 80% OFF",
+      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
+      "location": "현대아울렛 가든파이브점 · 아울렛관 1층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.15",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612519538&category=event&page=1&branchCd=B00175000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/1514ffd5-0fd8-4312-ad0b-5535553603cb.jpg",
       "topics": [
         "fashion"
       ]
@@ -774,43 +1104,57 @@
       ]
     },
     {
-      "id": "hyundai-E7702612518695",
+      "id": "hyundai-E1102612520197",
       "brand": "hyundai",
       "category": "discount",
-      "title": "여성패션 시즌오프",
+      "title": "여성패션 윈터 특가전",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612520197&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/24/64f68957-94a6-4df7-9868-0c9065ea98eb_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7702612520086",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "여성패션 프로모션",
       "summary": "현대백화점 현대아울렛 대전점 공식 쇼핑뉴스",
       "location": "현대아울렛 대전점 · 본매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612518695&category=event&page=1&branchCd=B00177000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/9db65cdc-3cf5-4f84-b1ab-7320e35c26be.jpg",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612520086&category=event&page=1&branchCd=B00177000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/1514ffd5-0fd8-4312-ad0b-5535553603cb.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7502611518002",
+      "id": "hyundai-E4502612520350",
       "brand": "hyundai",
       "category": "discount",
-      "title": "영캐주얼 & 란제리 UP TO 80% OFF",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 아울렛관 1층 대행사장",
-      "period": "2026.12.07 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502611518002&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/28/763e9a8f-d1c9-44b7-a3d6-7fafcd0d5ea4.jpg",
+      "title": "영패션 윈터 아우터 & 패션 아이템 특가전",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612520350&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/9405efe7-6d26-4f06-a598-afdfc32ab8c9.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7502612518874",
+      "id": "hyundai-E4502612520362",
       "brand": "hyundai",
       "category": "discount",
-      "title": "오프라벨 겨울 아동의류 특가전 UP TO 80% OFF",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 몰관 4층 행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612518874&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/00413a4c-4b26-49e4-a8da-b20236003037.jpg",
+      "title": "영패션 윈터 아우터 & 패션 아이템 특가전",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 행사장",
+      "period": "2026.12.10 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612520362&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/9405efe7-6d26-4f06-a598-afdfc32ab8c9.jpg",
       "topics": [
         "fashion"
       ]
@@ -844,15 +1188,15 @@
       ]
     },
     {
-      "id": "hyundai-E7502612519080",
+      "id": "hyundai-E4502612520366",
       "brand": "hyundai",
       "category": "discount",
-      "title": "지프 책가방 균일가 39,000원",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 본매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612519080&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202402/16/7d838a53-9c78-43b4-8a2f-e5558b81f6af.jpg",
+      "title": "주크 윈터 아우터 특가전",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · E/S 보이드",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612520366&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/5202211b-6bad-434b-9f24-ca4dd3d2c0a6.jpg",
       "topics": [
         "fashion"
       ]
@@ -872,29 +1216,29 @@
       ]
     },
     {
-      "id": "hyundai-E7502611518333",
+      "id": "hyundai-E4102612520094",
       "brand": "hyundai",
       "category": "discount",
-      "title": "캉골 신학기 가방 기획전 최대 30% OFF",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 본매장",
-      "period": "2026.12.03",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502611518333&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/08/f3234210-a13f-421d-b8ec-5644c8ca90c1_02.jpg",
+      "title": "코오롱스포츠 패딩 SPECIAL SALE",
+      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
+      "location": "미아점 · 해당 매장",
+      "period": "2026.12.11 ~ 2026.12.27",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4102612520094&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/08/d31601c9-9c7e-45ca-a894-bdb68a2bdbaf.jfif",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7302612518817",
+      "id": "hyundai-E4502612519324",
       "brand": "hyundai",
       "category": "discount",
-      "title": "컬럼비아 아우터 특가대전",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 팝업존",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612518817&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/20/40c9afb5-ba7e-4c2f-afa3-8c875376313f.jpg",
+      "title": "탠디 인기 슈즈 균일가전",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 대행사장 앞 광장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612519324&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/04/96c3bfc1-4ef5-45d9-8c79-e458ad986326.jpg",
       "topics": [
         "fashion"
       ]
@@ -928,6 +1272,76 @@
       ]
     },
     {
+      "id": "hyundai-E4502612519494",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "프리미엄 패딩 노비스 인기상품 특가 제안",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 해당 매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612519494&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202609/02/96c33b7c-53fc-4fcb-8f26-b9964d4fc7ca.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2702612520392",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "한섬 아우터 위크 프로모션",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본매장",
+      "period": "2026.12.04 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612520392&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/10/acba2b93-f694-4309-841d-19443db9534d.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4102612520186",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "한섬 아우터 위크 프로모션",
+      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
+      "location": "미아점 · 본매장",
+      "period": "2026.12.04 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4102612520186&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/31/944eb66a-d6c1-40a5-8957-ffaa9afdd0cb.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612519927",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "해외 럭셔리 아우터전 UP TO 50% ①",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 지하1층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519927&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202505/21/ee591c36-93e0-44a0-a7f7-69c87e922a5c_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612519928",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "해외 럭셔리 아우터전 UP TO 50% ②",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 지하1층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519928&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202505/21/ee591c36-93e0-44a0-a7f7-69c87e922a5c_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E7202612518642",
       "brand": "hyundai",
       "category": "discount",
@@ -956,15 +1370,57 @@
       ]
     },
     {
-      "id": "hyundai-E7302611518347",
+      "id": "hyundai-E7702612520250",
       "brand": "hyundai",
       "category": "discount",
-      "title": "헤지스 아우터 프로모션",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 해당 매장",
-      "period": "2026.12.04 ~ 2026.12.06",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302611518347&category=event&page=1&branchCd=B00173000",
+      "title": "헤지스 FW 특가전 30% + 추가 20% OFF",
+      "summary": "현대백화점 현대아울렛 대전점 공식 쇼핑뉴스",
+      "location": "현대아울렛 대전점 · 팝업스토어 앞",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612520250&category=event&page=1&branchCd=B00177000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/04/e25d9446-38e9-468f-b14e-dc958cc3b6bd_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2702612519796",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "헬렌카민스키 26 FW 인기 품목 특가전",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본매장",
+      "period": "2026.12.10 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612519796&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/6fcfca6b-2d50-4f65-a02d-f4dc8296dd3d.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612520063",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "홀리데이 특가전 캐주얼 PRE",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612520063&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/20/ef113157-9d30-4c62-89f4-ef313d9019cf.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612520080",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "홀리데이 특가전 캐주얼 PRE",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612520080&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/5e92a05b-3984-4618-8ee2-84e6742bd123.jpeg",
       "topics": [
         "fashion"
       ]
@@ -998,14 +1454,56 @@
       ]
     },
     {
+      "id": "lotte-THK00000000000127799",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[4F 여성패션] 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · 모바일 참여",
+      "period": "12.10(목) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127799&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127365",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[AK골프] 단일 2% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127365&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000575324",
       "brand": "lotte",
       "category": "discount",
-      "title": "[FJ 풋조이] 25F/W 60% 할인",
+      "title": "[FJ 풋조이] 25 F/W 60% 할인",
       "summary": "롯데백화점 공식 행사",
       "location": "아울렛 청주점 · 3F 본매장",
       "period": "11.23(월) ~ 12.31(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575324&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000128141",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[Fur] 진도모피 7%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 전주점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128141&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1026,28 +1524,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576902",
+      "id": "lotte-SNM00000000000570512",
       "brand": "lotte",
       "category": "discount",
-      "title": "[K2] F/W 상품 최대 60%",
+      "title": "[K2/아이더] 아웃도어 인기상품 최대 70%",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 기흥점 · 1F 행사장(숲모험놀이터 앞)",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576902&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000576915",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[K2] 한파 대비 겨울 아우터 특가전 최대 60%",
-      "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 광주월드컵점 · 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576915&ch=shopnow",
+      "location": "아울렛 대구율하점 · 2F 행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000570512&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1068,14 +1552,266 @@
       ]
     },
     {
-      "id": "lotte-THK00000000000126119",
+      "id": "lotte-SNM00000000000580252",
       "brand": "lotte",
       "category": "discount",
-      "title": "[골프] 단일 5% L.POINT 사은",
+      "title": "[MARKOFF] Open 슈즈 특가 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 의왕점 · FINE VILLE 1F 본매장",
+      "period": "12.11(금) OPEN",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580252&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580251",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[MARKOFF] Open 의류 특가 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 의왕점 · FINE VILLE 1F 본매장",
+      "period": "12.11(금) OPEN",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580251&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580249",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[MARKOFF] Open 잡화 특가 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 의왕점 · FINE VILLE 1F 본매장",
+      "period": "12.11(금) OPEN",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580249&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000574209",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[S.T.Dupont Paris] 듀퐁의류 추가 할인",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 파주점 · Luxury Ville 1F 본매장",
+      "period": "26.11.20(금) ~ 27.2.28(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574209&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579780",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[S마켓] F/W 시즌 방한화 & 러닝화 특가전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 건대스타시티점 · B1 교보문고 앞",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579780&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579766",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[게스진] 26 F/W Season Off 30%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 포항점 · 4F 본매장",
+      "period": "12.10(목) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579766&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127930",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프] 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127930&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000128028",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프] 단일 10% 모바일 상품권 사은",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 청량리점 · 백화점 · 모바일 참여",
-      "period": "12.1(화) ~ 12.31(목)",
-      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000126119&ch=shopnow",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128028&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000128162",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프] 단일 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동탄점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128162&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127333",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프] 단일 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127333&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000125652",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프] 단일 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 대구점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000125652&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000128142",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프] 단일 7%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 전주점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128142&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000565708",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프] 방한의류 최대 70% 특집",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 광주월드컵점 · 점행사장",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000565708&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127364",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프상품군] 단일 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127364&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127696",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[골프존마켓] 2% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 김해점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127696&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579896",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[글로벌 데님] 26 F/W 시즌오프",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 6F 각 매장",
+      "period": "12.10(목) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579896&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000125647",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[남성캐주얼] 단일브랜드 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 대구점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000125647&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000126026",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[남성패션 · 셔츠] 단일브랜드 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 대구점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000126026&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127964",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[남성패션] 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127964&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1096,70 +1832,98 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000552556",
+      "id": "lotte-THK00000000000128158",
       "brand": "lotte",
       "category": "discount",
-      "title": "[내셔널지오그래픽] Geo Week Up To 60%",
+      "title": "[남성패션] 단일 5~10% 사은",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 광주수완점 · A관 2F 행사장( 스노우피크 앞)",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000552556&ch=shopnow",
+      "location": "백화점 동탄점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128158&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000578959",
+      "id": "lotte-THK00000000000127335",
       "brand": "lotte",
       "category": "discount",
-      "title": "[내셔널지오그래픽] 가을상품 특가전",
+      "title": "[남성패션] 단일 7% 사은",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 김해점 · 1F 메인행사장 (폴로 옆)",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578959&ch=shopnow",
+      "location": "백화점 광복점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127335&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576393",
+      "id": "lotte-SNM00000000000579192",
       "brand": "lotte",
       "category": "discount",
-      "title": "[내셔널지오그래픽] 겨울 상품 초특가전",
+      "title": "[내셔널지오그래픽] 겨울 인기 상품 할인",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 미아점 · B1 문화광장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576393&ch=shopnow",
+      "location": "백화점 포항점 · 5F 본매장",
+      "period": "26.12.4(금) ~ 27.1.11(월)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579192&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000577140",
+      "id": "lotte-SNM00000000000579097",
       "brand": "lotte",
       "category": "discount",
-      "title": "[내셔널지오그래픽] 윈터 특가전",
+      "title": "[내셔널지오그래픽] 금액 할인 프로모션",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 광주월드컵점 · 1F 점 행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577140&ch=shopnow",
+      "location": "백화점 전주점 · 4F 본매장",
+      "period": "26.12.4(금) ~ 27.1.11(월)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579097&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000575808",
+      "id": "lotte-SNM00000000000579104",
       "brand": "lotte",
       "category": "discount",
-      "title": "[네파키즈] 다운/패딩 Up To 70%",
+      "title": "[내셔널지오그래픽] 금액별 할인 프로모션",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 기흥점 · 몰1F 행사장",
-      "period": "11.26(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575808&ch=shopnow",
+      "location": "백화점 구리점 · 4F 본매장",
+      "period": "26.12.4(금) ~ 27.1.11(월)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579104&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579410",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[내셔널지오그래픽] 아우터 특집 최대 60%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 동부산점 · 프리미엄 아울렛 · 프리미엄 아울렛 동부산점 1F 특설행사장",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579410&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579298",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[네파] F/W 특가 행사",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 김해점 · 1F 메인행사장(폴로옆)",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579298&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1180,20 +1944,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578447",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[노르디스크] 아우터 Up To 60%",
-      "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 이천점 · Fashion Ville 1F 본매장",
-      "period": "12.2(수) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578447&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000576443",
       "brand": "lotte",
       "category": "discount",
@@ -1208,28 +1958,56 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578510",
+      "id": "lotte-SNM00000000000579430",
       "brand": "lotte",
       "category": "discount",
-      "title": "[노스페이스] 패딩 상품전 20~50%",
+      "title": "[뉴발란스] 연아의 New Grey 다운 20%",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 포항점 · 7F 점행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578510&ch=shopnow",
+      "location": "백화점 안산점 · 본관 5F 본매장",
+      "period": "26.12.5(토) ~ 27.1.31(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579430&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576656",
+      "id": "lotte-SNM00000000000576031",
       "brand": "lotte",
       "category": "discount",
-      "title": "[뉴에라] F/W 상품 할인전",
+      "title": "[뉴발란스] 전 제품 20% 추가할인",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 광주월드컵점 · 1F 제시뉴욕 앞",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576656&ch=shopnow",
+      "location": "프리미엄 아울렛 파주점 · 패션빌 1F 본매장",
+      "period": "11.30(월) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576031&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580125",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[뉴발란스] 전 제품 30% 추가할인 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 이천점 · Sports Ville 1F 본매장",
+      "period": "12.11(금) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580125&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000575629",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[뉴발란스] 추가 할인 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 의왕점 · GF 뉴발란스 본매장",
+      "period": "12.11(금) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575629&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1264,6 +2042,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579394",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[데일리 슈즈] ~70% OFF 르슈망 Pop-Up",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 노원점 · 7F 이벤트홀",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579394&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000579604",
       "brand": "lotte",
       "category": "discount",
@@ -1272,6 +2064,20 @@
       "location": "프리미엄 아울렛 기흥점 · B2 본매장",
       "period": "12.10(목) ~ 12.27(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579604&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579842",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[듀엘] 인기 아우터 50-70%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 남악점 · 1층 남문 (10~13일) / 북문 (14~16일)",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579842&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1292,14 +2098,42 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576480",
+      "id": "lotte-THK00000000000125930",
       "brand": "lotte",
       "category": "discount",
-      "title": "[르꼬끄] 아우터 특집 최대 60%",
+      "title": "[란제리 · 구두 · 여성패션] 단일 10% 사은",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 동부산점 · 프리미엄 아울렛 · 프리미엄 아울렛 동부산점 2F 특설행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576480&ch=shopnow",
+      "location": "백화점 대구점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000125930&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579351",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[레노마맨] 남성패션 특가 Up To 80%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 대구율하점 · 2F 행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579351&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127835",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[레저/스포츠] 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127835&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1320,6 +2154,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579424",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[마쥬·산드로] 윈터 아우터 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 노원점 · 3F 본매장",
+      "period": "12.4(금) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579424&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000576067",
       "brand": "lotte",
       "category": "discount",
@@ -1334,14 +2182,56 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576395",
+      "id": "lotte-SNM00000000000578577",
       "brand": "lotte",
       "category": "discount",
-      "title": "[말본골프] 최대70% 이월상품전",
+      "title": "[모조] 시즌오프 F/W 상품 60%",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 김해점 · 이벤트홀(신관)",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576395&ch=shopnow",
+      "location": "프리미엄 아울렛 파주점 · Fashion Ville 1F 본매장",
+      "period": "12.4(금) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578577&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579627",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[무이] 25FW 시즌오프",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 동부산점 · 프리미엄 아울렛 · 1F 본매장",
+      "period": "12.1(화) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579627&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000578731",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[무크] 슈즈 균일가전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 광주월드컵점 · 1F 올리브영앞 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578731&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579147",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[미쏘] F/W 시즌오프",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 아쿠아몰 4F 본매장",
+      "period": "12.9(수) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579147&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1362,6 +2252,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000576303",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[바바패션] 12월 멤버쉽 특별 혜택",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 광주월드컵점 · 브랜드별 본매장",
+      "period": "12.4(금) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576303&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000576232",
       "brand": "lotte",
       "category": "discount",
@@ -1370,6 +2274,20 @@
       "location": "아울렛 남악점 · 1F 본매장",
       "period": "12.4(금) ~ 12.31(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576232&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579792",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[바쏘/앤드지/리버클래시] 겨울 남성패션 특가",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 대구율하점 · 2F 행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579792&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1418,6 +2336,20 @@
       ]
     },
     {
+      "id": "lotte-THK00000000000126171",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[백화점] 힐크릭골프/마틴골프/보그너골프 7%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 잠실점 · 백화점 · 모바일 참여",
+      "period": "12.7(월) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000126171&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000576535",
       "brand": "lotte",
       "category": "discount",
@@ -1432,14 +2364,42 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578419",
+      "id": "lotte-SNM00000000000579359",
       "brand": "lotte",
       "category": "discount",
-      "title": "[블랙야크키즈] 겨울의류 특가전",
+      "title": "[블랙야크] 겨울 아우터 특가대전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 구리점 · 5층 점행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578419&ch=shopnow",
+      "location": "프리미엄 아울렛 김해점 · 1F 메인행사장(폴로 옆)",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579359&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579547",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[비씨비지] 코트/구스점퍼 Up To-70%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 대전점 · B1 이벤트홀",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579547&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000517348",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[소다] 겨울슈즈 균일가전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 건대스타시티점 · B1 이벤트홀",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000517348&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1460,6 +2420,34 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579420",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[쉬즈미스·리스트] 윈터 특가 상품전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 노원점 · 4F 팝업",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579420&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579939",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[슈즈] [금강/랜드로바] 브랜드데이 20% SALE",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 안산점 · 본관 3F 본매장",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579939&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000579718",
       "brand": "lotte",
       "category": "discount",
@@ -1474,28 +2462,70 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578589",
+      "id": "lotte-THK00000000000125919",
       "brand": "lotte",
       "category": "discount",
-      "title": "[스케쳐스키즈] 운동화 & 부츠 특가전",
+      "title": "[스포츠 · 아웃도어] 단일 10% 사은",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 구리점 · 5F 본매장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578589&ch=shopnow",
+      "location": "백화점 대구점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000125919&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-THK00000000000123620",
+      "id": "lotte-THK00000000000128144",
       "brand": "lotte",
       "category": "discount",
-      "title": "[스톤아일랜드] 7% 사은",
+      "title": "[스포츠/레저/유스캐주얼] 단일 7%",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 인천점 · 모바일 참여",
-      "period": "10.29(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000123620&ch=shopnow",
+      "location": "백화점 전주점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128144&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127334",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[스포츠/레저] 단일 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127334&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000128163",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[스포츠/아웃도어] 단일 5~10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동탄점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128163&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127926",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[스포츠/아웃도어] 단일 7% 상당 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 노원점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127926&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1572,6 +2602,62 @@
       ]
     },
     {
+      "id": "lotte-THK00000000000127438",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[아쿠아몰_유스캐주얼/스포츠] 단일 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127438&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579427",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[어메이징크리] 7% 사은& 겨울아우터 추천",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 7F 본매장",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579427&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579491",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[에잇세컨즈] 26F/W SUPER SALE",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 광주월드컵점 · 1F 본매장",
+      "period": "26.12.10(목) ~ 27.1.6(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579491&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579553",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[에잇세컨즈] 26F/W Super SALE",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 구리점 · 1F 본매장",
+      "period": "26.12.10(목) ~ 27.1.6(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579553&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000579367",
       "brand": "lotte",
       "category": "discount",
@@ -1600,42 +2686,126 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576511",
+      "id": "lotte-THK00000000000128159",
       "brand": "lotte",
       "category": "discount",
-      "title": "[여성패션] 겨울코디 특가 상품전",
+      "title": "[여성 · 남성패션] 단일 7~10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동탄점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128159&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000128220",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[여성/영패션/진캐주얼] 단일 7~7.5% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 대전점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128220&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127537",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[여성패션] 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127537&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579415",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[여성패션] 균일가 초특가 상품전",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 미아점 · B1 이벤트홀",
-      "period": "12.6(일) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576511&ch=shopnow",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579415&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576498",
+      "id": "lotte-THK00000000000125928",
       "brand": "lotte",
       "category": "discount",
-      "title": "[온앤온/리스트] Up To 80%",
+      "title": "[여성패션] 단일 10% 사은",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 청주점 · 2F 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576498&ch=shopnow",
+      "location": "백화점 대구점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000125928&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576292",
+      "id": "lotte-THK00000000000127498",
       "brand": "lotte",
       "category": "discount",
-      "title": "[올리브데올리브] F/W 상품 최대 70%",
+      "title": "[영패션] 단일 7% 사은",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 남악점 · 1F 이벤트홀",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576292&ch=shopnow",
+      "location": "백화점 광복점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127498&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127536",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[영패션] 단일브랜드 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127536&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579064",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[올젠/R지오지아] F/W 특가전 UP TO 70%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 광주수완점 · A관 2F 행사장(엔젤리너스 앞)",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579064&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579139",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[와코루] 고객초대전 20~40%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 포항점 · 7F 점행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579139&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1650,6 +2820,20 @@
       "location": "아울렛 대구율하점 · 2F 행사장",
       "period": "12.4(금) ~ 12.10(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576406&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127497",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[유스캐주얼/데님] 단일 7.5% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127497&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1684,6 +2868,48 @@
       ]
     },
     {
+      "id": "lotte-THK00000000000125770",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[주방ㆍ식기ㆍ홈패션] 단일브랜드 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 대구점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000125770&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000128145",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[주방식기/홈패션/홈데코] 단일 7%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 전주점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000128145&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579288",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[지젤] 프리미엄 가죽가방 전품목 50% 할인",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 4F 북카페 앞",
+      "period": "12.11(금) ~ 12.24(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579288&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000572770",
       "brand": "lotte",
       "category": "discount",
@@ -1692,20 +2918,6 @@
       "location": "아울렛 남악점 · 3F 본매장",
       "period": "11.11(수) ~ 12.31(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000572770&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000571635",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[캘빈클라인 언더웨어] 26 F/W 번들 프로모션",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 중동점 · 2F 본매장",
-      "period": "11.6(금) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000571635&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1726,28 +2938,84 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576493",
+      "id": "lotte-SNM00000000000579539",
       "brand": "lotte",
       "category": "discount",
-      "title": "[커버낫/LEE/와키윌리] 아우터 최대 70%",
+      "title": "[커스텀멜로우] F/W 인기상품 초대 Up To 40%",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 청주점 · 2F 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576493&ch=shopnow",
+      "location": "백화점 광복점 · 6F 행사장",
+      "period": "12.11(금) ~ 12.24(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579539&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576762",
+      "id": "lotte-SNM00000000000579746",
       "brand": "lotte",
       "category": "discount",
-      "title": "[코데즈컴바인/게스] 데일리 언더웨어 특가",
+      "title": "[코닥] 26FW 금액 할인 프로모션",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 영등포점 · 3F 외부 행사장",
-      "period": "12.7(월) ~ 12.13(일)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576762&ch=shopnow",
+      "location": "백화점 안산점 · 본관 5F 본매장",
+      "period": "26.12.2(수) ~ 27.1.3(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579746&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579411",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[코닥] 아우터 특집 최대 60%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 동부산점 · 프리미엄 아울렛 · 프리미엄 아울렛 동부산점 1F 특설행사장",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579411&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579858",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[코닥아웃도어] 아우터/다운 특가 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 구리점 · 6F 본매장",
+      "period": "26.12.8(화) ~ 27.1.3(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579858&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579334",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[코오롱스포츠] 크리스마스 프로모션",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 전주점 · 4F 본매장",
+      "period": "12.5(토) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579334&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579719",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[클럽모나코] 해외패션 Up- To 80%",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 파주점 · 럭셔리빌 1F 중정 행사장",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579719&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1824,20 +3092,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576135",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[티나] 여성패션 50-70% 할인",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 노원점 · 7F 이벤트홀",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576135&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000476536",
       "brand": "lotte",
       "category": "discount",
@@ -1866,14 +3120,28 @@
       ]
     },
     {
-      "id": "lotte-CPM00000000000141642",
+      "id": "lotte-SNM00000000000580233",
       "brand": "lotte",
       "category": "discount",
-      "title": "[패션/잡화/뷰티] 금액할인권",
+      "title": "[파타고니아] 26F/W UP TO 20%",
       "summary": "롯데백화점 공식 행사",
-      "location": "일부 지점",
-      "period": "12.4(금) ~ 12.13(일)",
-      "sourceUrl": "https://www.lotteshopping.com/cpn/cpnDetail?cpnInfoNo=CPM00000000000141642&ch=shopnow",
+      "location": "프리미엄 아울렛 이천점 · Sports Ville 2F 본매장",
+      "period": "12.8(화) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580233&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579425",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[패션] 1/2/3/4/5만원 균일가전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · B1 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579425&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -1922,20 +3190,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000577051",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[풋조이] 골프 의류/용품 특가전",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 안산점 · 신관 5F 문화센터",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577051&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000576695",
       "brand": "lotte",
       "category": "discount",
@@ -1950,42 +3204,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578164",
+      "id": "lotte-SNM00000000000579423",
       "brand": "lotte",
       "category": "discount",
-      "title": "[하이드로겐] 한파대비 F/W Up To ~80%",
+      "title": "[헨리메인] 슈즈 겨울상품 특가전",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 이천점 · 스포츠빌1층 노스페이스 옆 행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578164&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000576724",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[헤지스] F/W 상품 추가 할인 행사",
-      "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 남악점 · 1F 베비에르매장옆",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576724&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000577053",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[헤지스] F/W 상품전 UP TO 50%",
-      "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 김해점 · 이벤트홀(신관)",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577053&ch=shopnow",
+      "location": "백화점 전주점 · 6F 점행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579423&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -2000,6 +3226,62 @@
       "location": "백화점 상인점 · 1F 정문 앞",
       "period": "11.27(금) ~ 12.10(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575093&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579197",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[헨리메인] 인기 슈즈 특가전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · B1 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579197&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127514",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[홈패션] 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 동부산점 · 메종 리빙전문관 · 모바일 참여",
+      "period": "12.4(금) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127514&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127798",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[홈패션] 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127798&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579406",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[홈패션] 균일가 초특가 상품전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 미아점 · B1 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579406&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -2048,14 +3330,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576032",
+      "id": "lotte-SNM00000000000579264",
       "brand": "lotte",
       "category": "discount",
-      "title": "[휠라] 아우터 특집 최대 70%",
+      "title": "[휠라] 최대 50% 원터 슈즈 프로모션",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 동부산점 · 프리미엄 아울렛 · 프리미엄 아울렛 동부산점 2F 특설행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576032&ch=shopnow",
+      "location": "백화점 중동점 · 7F 본매장",
+      "period": "12.5(토) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579264&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -2076,6 +3358,34 @@
       ]
     },
     {
+      "id": "lotte-THK00000000000127832",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "슈즈 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 구리점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127832&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127833",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "아웃도어 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 구리점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127833&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000578820",
       "brand": "lotte",
       "category": "discount",
@@ -2084,6 +3394,20 @@
       "location": "프리미엄 아울렛 기흥점 · B1 에잇세컨즈 (슈즈갤러리 옆)",
       "period": "26.12.10(목) ~ 27.1.6(수)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578820&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127831",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "여성패션 7% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 구리점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127831&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -2104,14 +3428,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576819",
+      "id": "lotte-SNM00000000000579349",
       "brand": "lotte",
       "category": "discount",
-      "title": "📍7F [보그너] 겨울 골프웨어 최대 50% 특집",
+      "title": "📍7F [골프] 7% 사은혜택& 데일리 골프웨어 추천",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 중동점 · 7F 본매장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576819&ch=shopnow",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579349&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -2286,6 +3610,48 @@
       ]
     },
     {
+      "id": "hyundai-E4702612519922",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "26FW 시즌 오프 폼라운지",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 본매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519922&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202610/14/09dbec65-6461-4793-bb4e-93f4e2e6b381.jpeg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4702612519924",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "26FW 시즌 오프 휴고보스",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 본매장",
+      "period": "2026.12.04",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519924&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202609/05/1a19847b-d0b1-481c-af31-3be5f252c439.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2102612519963",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "F/W COLLECTION - 디디에두보",
+      "summary": "현대백화점 압구정본점 공식 쇼핑뉴스",
+      "location": "압구정본점 · 본매장",
+      "period": "2026.12.08 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2102612519963&category=event&page=1&branchCd=B00121000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/08/2d232806-8550-4090-8546-355a77c3fbcc.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E2102611518539",
       "brand": "hyundai",
       "category": "shopping",
@@ -2328,6 +3694,20 @@
       ]
     },
     {
+      "id": "hyundai-E7302612519441",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "GUESS 토탈 패션 제안전",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 팝업존",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612519441&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/16/ae3e0f04-89fe-456b-b002-3f29106abc63_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E7902612518655",
       "brand": "hyundai",
       "category": "shopping",
@@ -2342,183 +3722,43 @@
       ]
     },
     {
-      "id": "hyundai-E7302612518835",
+      "id": "hyundai-E7802612519998",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "K2 아우터 클리어런스",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 대행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612518835&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/0513edfd-758b-4b7e-a5ee-fa641bfe660f_02.jpg",
+      "title": "[ 닥스 ] 겨울 아우터 특집전",
+      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "location": "현대아울렛 SPACE1 · 갤럭시 옆 행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612519998&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/08/02d89b60-032c-4556-9344-ef8213c899e3.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E4702611517981",
+      "id": "hyundai-E7802612520283",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 A.P.C",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "2026.12.01",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611517981&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/26/00499bdf-7727-491f-9cac-f2e348589677.jpg",
+      "title": "[ 아웃도어 ] WINTER SPECIAL BENEFIT ①",
+      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "location": "현대아울렛 SPACE1 · 본매장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520283&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/16/ad7d70d9-9f2a-41c3-a8ae-ea19a8f52974.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E4702611518230",
+      "id": "hyundai-E7802612520299",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 내셔널지오그래픽 키즈",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518230&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/28/3c9d8054-78e7-4185-b202-74962a0d4623.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518203",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 노스페이스 키즈",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518203&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/03/0f1c248a-3b01-4317-a1b5-dc028759287e_02.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518191",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 뉴발란스 키즈",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518191&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/28/88207cda-d724-4681-bac4-10f3c3355300.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611517971",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 듀베티카",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "2026.12.01 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611517971&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/13/41ff109b-1688-4120-9fd5-ef02b95c62b9.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518224",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 리틀그라운드",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518224&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/d7d27099-c682-406b-b627-15488c323018.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611517952",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 무스너클",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "2026.12.01",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611517952&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/26/adbfacf4-4e4c-42ae-b15a-8c9173a49e68.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518317",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 스노우피크",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518317&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/11/2df786b4-02ad-4c41-bf84-50f2a32dde87.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518192",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 영 패션",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 해당 매장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518192&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/17/886049c2-0994-4780-b513-65a39e715b3e.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518566",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 질스튜어트뉴욕",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518566&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/6035fe5d-aeec-4f1f-9f22-c04c0529a7ac.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611517963",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 캐나다구스",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "2026.12.01 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611517963&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/26/a3aa99dc-6a75-4011-ad2c-c96abf709e21.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4702611518216",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "WINTER 아우터 컬렉션 휠라 키즈",
-      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
-      "location": "충청점 · 본매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702611518216&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/28/9df6d1be-b749-4037-870d-c4d9b013f96d.jpg",
+      "title": "[ 아웃도어 ] WINTER SPECIAL BENEFIT ②",
+      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "location": "현대아울렛 SPACE1 · 본매장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520299&category=event&page=1&branchCd=B00178000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/26/8acdfe25-14c2-4d45-8dd9-8bc0caac5dcb_02.jpg",
       "topics": [
         "fashion"
       ]
@@ -2538,14 +3778,14 @@
       ]
     },
     {
-      "id": "hyundai-E7802612518903",
+      "id": "hyundai-E7802612520377",
       "brand": "hyundai",
       "category": "shopping",
       "title": "[ 윈터 슈즈 팝업 ] 쉐어러스",
       "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
       "location": "현대아울렛 SPACE1 · 아디다스 매장 옆 행사장",
-      "period": "2026.12.04 ~ 2027.01.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612518903&category=event&page=1&branchCd=B00178000",
+      "period": "2026.12.11 ~ 2027.01.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612520377&category=event&page=1&branchCd=B00178000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/b186f99e-0a6b-4c7a-a4e9-18ab2a1c1138.jpg",
       "topics": [
         "fashion"
@@ -2566,15 +3806,15 @@
       ]
     },
     {
-      "id": "hyundai-E7202612518837",
+      "id": "hyundai-E1102612519847",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "[POP-UP] 코치 아우터 컬렉션",
-      "summary": "현대백화점 현대아울렛 김포점 공식 쇼핑뉴스",
-      "location": "현대아울렛 김포점 · EAST 1F 본매장 / EAST 3F 팝업 매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7202612518837&category=event&page=1&branchCd=B00172000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/ef8f0638-bc2a-4601-87d1-391c4c97a87e.jpg",
+      "title": "[POP-UP STORE] 엄마의잡화점",
+      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
+      "location": "킨텍스점 · 2층 PS 행사장",
+      "period": "2026.12.14 ~ 2026.12.27",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519847&category=event&page=1&branchCd=B00145000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/397b9b1a-aaf1-4fd5-9799-3f80715cc55d.jpg",
       "topics": [
         "fashion"
       ]
@@ -2608,6 +3848,20 @@
       ]
     },
     {
+      "id": "hyundai-E2702612518881",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "[서프라이즈 펀딩] 파렌 착장의 완성 셋업 & 코트",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 스타벅스 앞",
+      "period": "2026.12.18 ~ 2027.02.28",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612518881&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/3c7ba783-b6e9-4c29-8004-c5167a54b241.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E7102611518536",
       "brand": "hyundai",
       "category": "shopping",
@@ -2617,6 +3871,20 @@
       "period": "2026.12.04 ~ 2026.12.10",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102611518536&category=event&page=1&branchCd=B00171000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/23/dfbda873-3c47-4a63-9071-c177d4593ec4_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612519744",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "감각적인 겨울 여성 패션 특집전",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 지하1층 대행사장",
+      "period": "2026.12.14 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519744&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/1514ffd5-0fd8-4312-ad0b-5535553603cb.jpg",
       "topics": [
         "fashion"
       ]
@@ -2664,43 +3932,29 @@
       ]
     },
     {
-      "id": "hyundai-E1102612518586",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "겨울, 우아함을 더하다 여성 디자이너 & 모피 클리어런스전",
-      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
-      "location": "신촌점 · 본관 지하2층 대행사장",
-      "period": "2026.12.07 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612518586&category=event&page=1&branchCd=B00127000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/d4d02f19-4a4a-490a-937a-dbca1357ee53.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E1102612518693",
+      "id": "hyundai-E1102612519952",
       "brand": "hyundai",
       "category": "shopping",
       "title": "겨울의 품격 프리미엄 모피 초대전",
-      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
-      "location": "킨텍스점 · 지하 1층 행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612518693&category=event&page=1&branchCd=B00145000",
+      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
+      "location": "미아점 · 지하 1층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519952&category=event&page=1&branchCd=B00141000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/aa2ec287-e7af-483f-ac3f-0ad962a1e8d9.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E1102612518680",
+      "id": "hyundai-E4702612519531",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "겨울의 품격 프리미엄 모피 초대전",
-      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
-      "location": "킨텍스점 · 지하 1층 행사장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612518680&category=event&page=1&branchCd=B00145000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/996cf6ff-994f-4fdf-a866-ca4481be5584.jpg",
+      "title": "골프존과 함께 준비하는 골프 클럽",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 본매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519531&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202503/25/4f421b07-654f-4103-9046-596de7444bad.png",
       "topics": [
         "fashion"
       ]
@@ -2720,28 +3974,42 @@
       ]
     },
     {
-      "id": "hyundai-E1102611518518",
+      "id": "hyundai-E7302612519628",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "놓칠 수 없는 기회! 손정완 FW 클리어런스",
-      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
-      "location": "천호점 · 지하1층 대행사장",
-      "period": "2026.12.07 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102611518518&category=event&page=1&branchCd=B00126000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/30/d4cc0d6a-cee0-4e1b-a183-969d335b9b35.jpg",
+      "title": "동우모피 Winter Fur Collection",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612519628&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202512/30/1e12d8c8-072b-4558-862c-ad75716b17e6.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E2702611518560",
+      "id": "hyundai-E2702612520040",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "따스한 겨울의 빛 코오롱 스포츠",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 해당 매장",
+      "period": "2026.12.11 ~ 2026.12.27",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612520040&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/08/a14a2cd4-d669-439f-84db-639219b10ae0.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2702612519938",
       "brand": "hyundai",
       "category": "shopping",
       "title": "레노마골프 골프 아우터 제안",
       "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
       "location": "신촌점 · 본매장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702611518560&category=event&page=1&branchCd=B00127000",
+      "period": "2026.12.04 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612519938&category=event&page=1&branchCd=B00127000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/06/5598bac0-0fc0-431e-8502-811197548964.jpg",
       "topics": [
         "fashion"
@@ -2776,34 +4044,6 @@
       ]
     },
     {
-      "id": "hyundai-E7302611518270",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "박홍근 홈패션과 포근한 겨울나기",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 동현아스퀘어",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302611518270&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/29/5221f7c8-db10-4367-b6d9-aa9b3156f3da.jfif",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4502612518884",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "본격적인 겨울 준비! : 코오롱스포츠 & 노스페이스화이트라벨",
-      "summary": "현대백화점 킨텍스점 공식 쇼핑뉴스",
-      "location": "킨텍스점 · 해당 매장",
-      "period": "2026.12.04 ~ 2026.12.13",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612518884&category=event&page=1&branchCd=B00145000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/527cdf60-ac78-4b03-8494-03f642e9e7db.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "hyundai-E4602611518133",
       "brand": "hyundai",
       "category": "shopping",
@@ -2813,6 +4053,34 @@
       "period": "",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4602611518133&category=event&page=1&branchCd=B00146000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/01/76241a4f-bebb-4013-bde7-763f6c71dacf.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4702612519536",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "스타일리시한 아웃도어룩 스노우피크",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 본매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519536&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/20/159fc7a2-f894-40c3-8bbe-5fdc19bcb3b9_02.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7302612519419",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "스포츠 캐주얼 NBA 의류 / 잡화 상품 제안",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 동현아스퀘어",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612519419&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/18/d93a98fd-87c9-4ace-93f6-85e23ff9df1f_02.jpg",
       "topics": [
         "fashion"
       ]
@@ -2832,6 +4100,62 @@
       ]
     },
     {
+      "id": "hyundai-E4702612519577",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "아웃도어 파이널 슈퍼 위크 K2ㅣ내셔널지오그래픽",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 오픈 스튜디오",
+      "period": "2026.12.11 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519577&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/0513edfd-758b-4b7e-a5ee-fa641bfe660f_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4702612519575",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "아웃도어 파이널 슈퍼 위크 노스페이스ㅣ노르디스크",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 오픈 스튜디오",
+      "period": "2026.12.11 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519575&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/d22e19c9-9f7b-4a2b-9847-b1e281ed2fe8.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4702612519565",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "아웃도어 파이널 슈퍼 위크 만다리나덕",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 오픈 스튜디오",
+      "period": "2026.12.11 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519565&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202603/26/abbd2b96-8e1f-4785-a77f-f8bc593c4639_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4702612519570",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "아웃도어 파이널 슈퍼 위크 아이더ㅣ네파",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 오픈 스튜디오",
+      "period": "2026.12.11 ~ 2026.12.20",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519570&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/10/af703473-b415-4a94-ae37-950be93470c1_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E7502611517095",
       "brand": "hyundai",
       "category": "shopping",
@@ -2841,6 +4165,20 @@
       "period": "2026.11.27 ~ 2026.12.27",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502611517095&category=event&page=1&branchCd=B00175000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/06/2c9d3e3a-de86-4da3-9d2e-0ed2bae0e026_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612519747",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "여성패션 FW 아이템 추천",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2026.12.14 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612519747&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/27/a239bb5b-c8b6-482e-8707-58fd1a93081c.jpg",
       "topics": [
         "fashion"
       ]
@@ -2860,15 +4198,43 @@
       ]
     },
     {
-      "id": "hyundai-E1102612518639",
+      "id": "hyundai-E7302612519437",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "여성패션 겨울 연합전",
-      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
-      "location": "미아점 · 지하 1층 대행사장",
-      "period": "2026.12.07 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612518639&category=event&page=1&branchCd=B00141000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/1514ffd5-0fd8-4312-ad0b-5535553603cb.jpg",
+      "title": "영캐주얼 브랜드 아우터 제안",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 대행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612519437&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/02/50153a3b-f3f7-466d-aa9d-5cba714e745f_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2602612520090",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "우리 아이 따뜻한 신발 토박스",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 에스컬레이터 옆",
+      "period": "2026.12.11 ~ 2026.12.27",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2602612520090&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/11/5948fbc5-68d9-487a-ad8f-7e90739470f3.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4702612520005",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "우먼스 패션 26FW SEASON OFF",
+      "summary": "현대백화점 충청점 공식 쇼핑뉴스",
+      "location": "충청점 · 본매장",
+      "period": "2026.12.11",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612520005&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/ced55e52-33d6-48fe-90a9-e68d347e1c59.jpg",
       "topics": [
         "fashion"
       ]
@@ -2916,15 +4282,15 @@
       ]
     },
     {
-      "id": "hyundai-E2902612518992",
+      "id": "hyundai-E2102612519921",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "진도모피 POP-UP",
-      "summary": "현대백화점 울산점 공식 쇼핑뉴스",
-      "location": "울산점 · 팝업스토어",
-      "period": "2026.12.07 ~ 2026.12.17",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2902612518992&category=event&page=1&branchCd=B00129000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/02/3adb1d9f-2ee0-4cd9-9b4f-044cb6cb6256.jpg",
+      "title": "지미추 2026 F/W 신상품 제안",
+      "summary": "현대백화점 압구정본점 공식 쇼핑뉴스",
+      "location": "압구정본점 · 본매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2102612519921&category=event&page=1&branchCd=B00121000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/07/17268b1c-2657-469a-8fc4-fa04a8e1715d_02.jpg",
       "topics": [
         "fashion"
       ]
@@ -2944,29 +4310,57 @@
       ]
     },
     {
-      "id": "hyundai-E4702612518626",
+      "id": "hyundai-E4702612519534",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "타미 진스 26FW 시즌 오프",
+      "title": "코오롱스포츠만의 아이코닉한 다운 라인업",
       "summary": "현대백화점 충청점 공식 쇼핑뉴스",
       "location": "충청점 · 본매장",
-      "period": "2026.12.04",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612518626&category=event&page=1&branchCd=B00147000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/20/ef113157-9d30-4c62-89f4-ef313d9019cf.jpg",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612519534&category=event&page=1&branchCd=B00147000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202512/24/949a8dbc-b5ef-4f1e-8057-537c66f6e823_02.png",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E2702611518552",
+      "id": "hyundai-E2702612519937",
       "brand": "hyundai",
       "category": "shopping",
       "title": "테일러메이드 골프 아우터 제안",
       "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
       "location": "신촌점 · 본매장",
-      "period": "2026.12.04 ~ 2026.12.10",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702611518552&category=event&page=1&branchCd=B00127000",
+      "period": "2026.12.04 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612519937&category=event&page=1&branchCd=B00127000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/01/fc547bb7-0809-4886-bf2c-204c25a6de95_02.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7302612519596",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "포근한 겨울을 위한 슈즈 제안",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 해당 매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612519596&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/04/96c3bfc1-4ef5-45d9-8c79-e458ad986326.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2702612520200",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "폴로 랄프로렌 칠드런 신학기 책가방 컬렉션",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 해당 매장",
+      "period": "2026.12.11 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612520200&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/721e662b-8133-40f7-b37b-9b1aba32b2e8.jpg",
       "topics": [
         "fashion"
       ]
@@ -3028,6 +4422,34 @@
       ]
     },
     {
+      "id": "hyundai-E1102612520007",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "해외 럭셔리 아우터전 듀베티카",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 지하1층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612520007&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/10/6d9601b8-bcd3-4741-8fff-c13cc3f42cbb_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612520085",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "해외 럭셔리 아우터전 에르흐스",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 지하1층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612520085&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/17/975758d7-9bf8-43a2-b353-947de82be101.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E7202612518830",
       "brand": "hyundai",
       "category": "shopping",
@@ -3042,6 +4464,48 @@
       ]
     },
     {
+      "id": "hyundai-E2602612519651",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "헤지스(여성) 26 F/W 시즌 오프",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 행사장",
+      "period": "2026.12.11 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2602612519651&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/d57b8d60-f674-4aed-bb11-534f8f59b84e.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2102612519920",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "헬렌카민스키 2026 F/W 신상품 제안",
+      "summary": "현대백화점 압구정본점 공식 쇼핑뉴스",
+      "location": "압구정본점 · 본매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2102612519920&category=event&page=1&branchCd=B00121000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/07/77836446-6dd8-4fa5-85ac-eb34d037cade_02.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612520121",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "홀리데이 베딩 컬렉션 박홍근홈패션",
+      "summary": "현대백화점 천호점 공식 쇼핑뉴스",
+      "location": "천호점 · 지하1층 대행사장",
+      "period": "2026.12.11 ~ 2026.12.17",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612520121&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/08/ef5da455-9a9a-40ea-9fb8-4f173c8c5a0d.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E4602611518145",
       "brand": "hyundai",
       "category": "shopping",
@@ -3051,20 +4515,6 @@
       "period": "2026.12.04 ~ 2026.12.06",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4602611518145&category=event&page=1&branchCd=B00146000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/26/a0d28cee-d36c-4bf6-b714-58110d9bb5d7_02.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000571943",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[ 듀엘 / 주크 ] 겨울 아우터 특집전",
-      "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 서울역점 · 2F 특설매장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000571943&ch=shopnow",
-      "imageUrl": "",
       "topics": [
         "fashion"
       ]
@@ -3098,6 +4548,20 @@
       ]
     },
     {
+      "id": "lotte-THK00000000000127899",
+      "brand": "lotte",
+      "category": "gift",
+      "title": "[AK골프] 모바일 사은행사",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 대구율하점 · 모바일 참여",
+      "period": "12.18(금) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127899&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000577089",
       "brand": "lotte",
       "category": "shopping",
@@ -3106,6 +4570,20 @@
       "location": "프리미엄 아울렛 기흥점 · 몰B1 행사장",
       "period": "12.10(목) ~ 12.16(수)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577089&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000578785",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[DOD] 겨울 아우터 특집전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 남악점 · 1F 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578785&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3140,34 +4618,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576070",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[JJ지고트/샤틴] F/W 여성패션 Pop-Up",
-      "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 기흥점 · 몰B1 행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576070&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000576879",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[K2/밀레] 방한의류 특별 초대전",
-      "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 청주점 · 3F 특설매장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576879&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000578681",
       "brand": "lotte",
       "category": "shopping",
@@ -3182,28 +4632,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576398",
+      "id": "lotte-SNM00000000000578903",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[K2] 겨울 아우터 특집전",
+      "title": "[MIXXO] 26 F/W Season Off",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 고양터미널점 · 1F 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576398&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000575420",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[K2] 겨울아우터 특집전",
-      "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 남악점 · 3F 이벤트홀",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575420&ch=shopnow",
+      "location": "백화점 대전점 · 1F, 별관 미쏘 본매장(042-601-3129)",
+      "period": "12.9(수) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578903&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3238,20 +4674,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576570",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[OWO] K-패션 Pop-Up",
-      "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 서울역점 · 2F 특설 행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576570&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000456729",
       "brand": "lotte",
       "category": "shopping",
@@ -3280,14 +4702,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000573701",
+      "id": "lotte-SNM00000000000561851",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[골든듀] Holiday New Collection",
+      "title": "[게스] F/W 인기상품 특집전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 상인점 · 1F 본매장",
-      "period": "11.20(금) ~ 12.27(일)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573701&ch=shopnow",
+      "location": "아울렛 고양터미널점 · 1F 행사장",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561851&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3302,6 +4724,34 @@
       "location": "백화점 포항점 · 1F 본매장",
       "period": "11.20(금) ~ 12.27(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573910&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000573701",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[골든듀] Holiday New Collection",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 상인점 · 1F 본매장",
+      "period": "11.20(금) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573701&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580010",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[골프/아웃도어] 겨울 패션 Festa",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 7F 본매장",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580010&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3364,42 +4814,70 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576465",
+      "id": "lotte-SNM00000000000579149",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[네파] F/W 인기 상품전",
+      "title": "[내셔널지오그래픽] 27 S/S 신학기 얼리버드",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 광주월드컵점 · 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576465&ch=shopnow",
+      "location": "백화점 포항점 · 5F 본매장",
+      "period": "12.3(목) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579149&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576091",
+      "id": "lotte-SNM00000000000578985",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[네파] 겨울 아우터 특집",
+      "title": "[내셔널지오그래픽] 27SS 신학기 얼리버드",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 남악점 · 3F 이벤트홀",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576091&ch=shopnow",
+      "location": "백화점 구리점 · 4F 본매장",
+      "period": "12.3(목) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578985&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576148",
+      "id": "lotte-SNM00000000000578920",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[네파] 겨울패딩 상품전",
+      "title": "[내셔널지오그래픽] 겨울 아우터 특집전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 동래점 · 5F 특설행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576148&ch=shopnow",
+      "location": "아울렛 남악점 · 1F 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578920&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000574385",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[내셔널지오그래픽키즈] 신학기 가방 제안",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 상인점 · 5F 본매장",
+      "period": "11.27(금) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574385&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000578913",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[노르디스크] 겨울 아우터 특집전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 남악점 · 1F 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578913&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3448,6 +4926,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579886",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[노스페이스] F/W 아우터 기획전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 영등포점 · B1F 외부행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579886&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000578482",
       "brand": "lotte",
       "category": "shopping",
@@ -3462,14 +4954,42 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000579756",
+      "id": "lotte-SNM00000000000579331",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[노스페이스] 아우터 컬렉션",
+      "title": "[노스페이스] 아우터 베스트 아이템",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 광주점 · 6F 본매장",
-      "period": "12.4(금) ~ 12.31(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579756&ch=shopnow",
+      "location": "백화점 전주점 · 4F 본매장",
+      "period": "12.5(토) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579331&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579813",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[노스페이스에디션] Winter 패션 WEEK!",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 의왕점 · 1층 아디다스 매장 앞",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579813&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580135",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[뉴발란스] Grand Renewal Open",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 청량리점 · 백화점 · 6F 본매장",
+      "period": "12.11(금) OPEN",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580135&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3518,20 +5038,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000498793",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[다이나핏] F/W 인기 상품초대전",
-      "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 고양터미널점 · 1F 행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000498793&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000578519",
       "brand": "lotte",
       "category": "shopping",
@@ -3546,10 +5052,24 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579949",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[더화이트갤러리] 26FW 창고대공개 클리어런스전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 구리점 · 7F 행사장 및 본매장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579949&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000578492",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[디스커버리] 겨울 아우터 WEEK",
+      "title": "[디스커버리] 겨울 아우터 Week",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 센텀시티점 · 5F 본매장",
       "period": "12.1(화) ~ 12.31(목)",
@@ -3560,14 +5080,28 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000575952",
+      "id": "lotte-SNM00000000000579543",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[디스커버리] 겨울 아우터 특집",
+      "title": "[라인/KL/케네스레이디] 린컴퍼니 대전",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 남악점 · 3F 이벤트홀",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575952&ch=shopnow",
+      "location": "아울렛 대구율하점 · 1F 이벤트홀",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579543&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579893",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[롯데몰 벨리타운 청량리] 영패션 Season Off",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 청량리점 · 쇼핑몰",
+      "period": "12.1(화) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579893&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3588,6 +5122,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000580258",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[르니앤맥코이] 겨울 아우터 패션 제안",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 포항점 · 7F 점행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580258&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000576781",
       "brand": "lotte",
       "category": "shopping",
@@ -3602,14 +5150,42 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578908",
+      "id": "lotte-SNM00000000000579321",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[리스트] 겨울 인기 상품전",
+      "title": "[리고리티] 키즈 잡화/의류 팝업",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 포항점 · 7F 점행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578908&ch=shopnow",
+      "location": "백화점 안산점 · 신관2F 팝업존",
+      "period": "26.12.9(수) ~ 27.1.31(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579321&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579737",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[리바이스] 26 F/W Season Off 30-40",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 포항점 · 4F 본매장",
+      "period": "26.12.10(목) ~ 27.1.3(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579737&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000574444",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[리틀그라운드] 신학기 가방 제안",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 상인점 · 5F 본매장",
+      "period": "11.27(금) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574444&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3630,34 +5206,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000575478",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[매드캐토스] 겨울 골프웨어 컬렉션",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 중동점 · 7F 본매장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575478&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000575758",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[메트로시티] 겨울 패션 컬렉션",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 구리점 · 1F 본매장",
-      "period": "11.25(수) ~ 12.31(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575758&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000576706",
       "brand": "lotte",
       "category": "shopping",
@@ -3666,20 +5214,6 @@
       "location": "백화점 인천점 · 1F 본매장",
       "period": "12.1(화) ~ 12.31(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576706&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000570924",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[무브스포츠] by 데상트 Pop-Up",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 노원점 · 8F 팝업",
-      "period": "26.11.6(금) ~ 27.1.31(일)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000570924&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3700,14 +5234,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000575904",
+      "id": "lotte-SNM00000000000580178",
       "brand": "lotte",
       "category": "shopping",
       "title": "[미샤] 25F/W Season Off",
       "summary": "롯데백화점 공식 행사",
-      "location": "프리미엄 아울렛 동부산점 · 프리미엄 아울렛 · 2F 본매장",
+      "location": "프리미엄 아울렛 파주점 · Fashion Ville 1F 본매장",
       "period": "12.4(금) ~",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575904&ch=shopnow",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580178&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3722,6 +5256,20 @@
       "location": "백화점 광주점 · 1F 본매장",
       "period": "12.1(화) ~ 12.31(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000532262&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000578858",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[밀레] FW 겨울 상품전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동래점 · 5F 특설행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578858&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3756,20 +5304,6 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576931",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[보브] 나만의 패션 아우터 특집",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 포항점 · 7F 점행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576931&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000579807",
       "brand": "lotte",
       "category": "shopping",
@@ -3784,14 +5318,28 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000562092",
+      "id": "lotte-SNM00000000000579969",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[비너스/갓바디] 란제리·이너웨어 특집",
+      "title": "[블랙야크/네파] 아웃도어 방한의류 특집",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 전주점 · 6F 점행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000562092&ch=shopnow",
+      "location": "아울렛 청주점 · 3F 특설매장",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579969&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580193",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[비이커] 25F/W Season Off",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 파주점 · Luxury Ville 2F 본매장",
+      "period": "12.1(화) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580193&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3812,6 +5360,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000577127",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[생로랑] New Collection",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동탄점 · 1F 본매장",
+      "period": "12.1(화) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577127&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000575825",
       "brand": "lotte",
       "category": "shopping",
@@ -3820,6 +5382,20 @@
       "location": "백화점 창원점 · B1 본매장",
       "period": "11.27(금) ~ 12.20(일)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575825&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579691",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[세사] 26FW 홈스타일 베딩 제안",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동래점 · 7F 본매장",
+      "period": "12.11(금) ~ 12.20(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579691&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3840,28 +5416,28 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000575886",
+      "id": "lotte-SNM00000000000579191",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[스케쳐스] 겨울 아우터&슈즈 특집",
+      "title": "[쉬즈미스] 설레이는 겨울 아우터 인기상품전",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 남악점 · 3F 이벤트홀",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000575886&ch=shopnow",
+      "location": "백화점 포항점 · 9F 행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579191&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000568264",
+      "id": "lotte-SNM00000000000578930",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[스톤아일랜드] F/W 컬렉션 Pop-Up",
+      "title": "[스노우피크] 겨울 아우터 특집전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 인천점 · 1F 시그니처홀",
-      "period": "10.29(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000568264&ch=shopnow",
+      "location": "아울렛 남악점 · 1F 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578930&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3910,14 +5486,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578661",
+      "id": "lotte-SNM00000000000578777",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[아웃도어/스포츠] 겨울 필수 아이템 특집전",
+      "title": "[아비뉴197] 패션셀럽 Pop Up",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 건대스타시티점 · B1 이벤트홀",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578661&ch=shopnow",
+      "location": "백화점 전주점 · 1층 엘리베이터홀",
+      "period": "12.12(토) ~ 12.24(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578777&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3938,28 +5514,28 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576420",
+      "id": "lotte-SNM00000000000568229",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[아웃도어] 겨울 인기 상품전",
+      "title": "[아웃도어] 겨울 패딩& 시즌 인기 아이템 제안",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 미아점 · B1 이벤트홀",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576420&ch=shopnow",
+      "location": "백화점 청량리점 · 백화점 · 5F 본매장",
+      "period": "10.26(월) ~ 12.31(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000568229&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000568229",
+      "id": "lotte-SNM00000000000579831",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[아웃도어] 겨울 패딩&시즌 인기 아이템 제안",
+      "title": "[아웃도어] 겨울을 입다 : 아우터 컬렉션",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 청량리점 · 백화점 · 5F 본매장",
-      "period": "10.26(월) ~ 12.31(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000568229&ch=shopnow",
+      "location": "백화점 건대스타시티점 · B1 이벤트홀",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579831&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -3980,28 +5556,42 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000574847",
+      "id": "lotte-SNM00000000000580263",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[아이더/노르디스크] FW 다운 상품전",
+      "title": "[아웃도어]아우터 FESTA",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 동래점 · 2F 특설행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574847&ch=shopnow",
+      "location": "백화점 대전점 · B1 이벤트홀",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580263&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576275",
+      "id": "lotte-SNM00000000000580205",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[아이더] Winter 아우터 대전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 의왕점 · 1F 아디다스 매장 앞",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580205&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579268",
       "brand": "lotte",
       "category": "shopping",
       "title": "[아이더] 겨울 아우터 특집전",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 고양터미널점 · 1F 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576275&ch=shopnow",
+      "location": "아울렛 남악점 · 1F 이벤트홀",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579268&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4036,6 +5626,20 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000578774",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[아페쎄 골프] F/W25 Season Off",
+      "summary": "롯데백화점 공식 행사",
+      "location": "프리미엄 아울렛 동부산점 · 프리미엄 아울렛 · 1F 본매장",
+      "period": "26.12.4(금) ~ 27.1.31(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578774&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000576761",
       "brand": "lotte",
       "category": "shopping",
@@ -4064,28 +5668,28 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576863",
+      "id": "lotte-SNM00000000000579308",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[여성캐주얼] 인기상품 특집전",
+      "title": "[여성패션] 겨울 인기상품전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 미아점 · B1 이벤트홀",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576863&ch=shopnow",
+      "location": "백화점 건대스타시티점 · B1 이벤트홀 A관",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579308&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000561876",
+      "id": "lotte-SNM00000000000579282",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[여성패션] 겨울 추천 상품",
+      "title": "[여성패션] 유명 디자이너 겨울 패션 제안",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 건대스타시티점 · B1 이벤트홀 A관",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000561876&ch=shopnow",
+      "location": "백화점 중동점 · 5F 점행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579282&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4106,42 +5710,56 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576490",
+      "id": "lotte-SNM00000000000579849",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[영캐주얼] Super Week",
+      "title": "[여성패션] 홀리데이 패션 페스타",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 광주월드컵점 · 1F 행사장(제이제이지고트 앞)",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576490&ch=shopnow",
+      "location": "백화점 광복점 · 3F 본매장",
+      "period": "12.11(금) ~ 12.25(금)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579849&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000431179",
+      "id": "lotte-SNM00000000000579538",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[올젠] 겨울 아우터 인기상품 모음전",
+      "title": "[영패션] 인기상품전",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 고양터미널점 · 1F 행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000431179&ch=shopnow",
+      "location": "아울렛 광주월드컵점 · 1F 행사장(듀엘 앞)",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579538&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000576312",
+      "id": "lotte-SNM00000000000579114",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[올포유] 겨울 골프의류 특집전",
+      "title": "[영패션] 홀리데이 패션 페스타",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 고양터미널점 · 3F 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576312&ch=shopnow",
+      "location": "백화점 광복점 · 3F 본매장",
+      "period": "12.11(금) ~ 12.25(금)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579114&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000576995",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[유스캐주얼] 크리스마스 아우터 상품전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 광복점 · 4F 본매장",
+      "period": "12.11(금) ~ 12.25(금)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576995&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4162,42 +5780,28 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576502",
+      "id": "lotte-SNM00000000000579564",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[주방·식기·홈패션] 연말 홈파티 상품전",
+      "title": "[제시뉴욕/라이프워크] 패션대전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 노원점 · 7F 이벤트홀",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576502&ch=shopnow",
+      "location": "아울렛 광주월드컵점 · 1F 행사장(광장 기둥)",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579564&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000574723",
+      "id": "lotte-SNM00000000000579397",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[진도모피/시스막스/크레송] 프리미엄 쇼핑 찬스!",
+      "title": "[진도모피｜동우모피] 송년감사 초대전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 구리점 · 3F E/S 하행선 앞 행사장",
-      "period": "12.7(월) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000574723&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000576462",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[진도모피] 고객감사 초대전",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 안산점 · 본관 3F 특설행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576462&ch=shopnow",
+      "location": "백화점 전주점 · 6F 점행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579397&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4232,14 +5836,56 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576522",
+      "id": "lotte-SNM00000000000579980",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[케네스레이디/LAP] Winter 패션 기획전",
+      "title": "[캘빈클라인 언더웨어] 26 F/W Season off",
       "summary": "롯데백화점 공식 행사",
-      "location": "아울렛 청주점 · 2F 점행사장",
-      "period": "12.3(목) ~ 12.9(수)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576522&ch=shopnow",
+      "location": "백화점 포항점 · 4F 본매장",
+      "period": "12.10(목) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579980&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580163",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[캘빈클라인 언더웨어] Season Off",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 전주점 · 6F 본매장",
+      "period": "12.10(목) OPEN",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580163&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579764",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[캘빈클라인진] 26 F/W Season Off",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 포항점 · 4F 본매장",
+      "period": "12.10(목) ~",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579764&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579385",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[컨버스]겨울상품 특집전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 남악점 · 2F 마트연결통로",
+      "period": "12.10(목) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579385&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4274,40 +5920,12 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000578527",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[태림모피] 프리미엄 FUR 컬렉션",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 센텀시티점 · B1 더 스테이지",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578527&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "lotte-SNM00000000000573787",
-      "brand": "lotte",
-      "category": "shopping",
-      "title": "[토그] 패션셀럽 Pop Up",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 전주점 · 1층 엘리베이터홀",
-      "period": "11.27(금) ~ 12.11(금)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000573787&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-SNM00000000000578676",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[톰보이ㅣ보브] 26 F/W SEASON OFF",
+      "title": "[톰보이ㅣ보브] 26 F/W Season Off",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 중동점 · 2F본매장",
+      "location": "백화점 중동점 · 2F 본매장",
       "period": "11.27(금) ~",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000578676&ch=shopnow",
       "imageUrl": "",
@@ -4358,10 +5976,24 @@
       ]
     },
     {
+      "id": "lotte-SNM00000000000579515",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "[팬텀/볼빅/레노마골프] 겨울 골프 아우터 대전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 대구율하점 · 1F 이벤트홀",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579515&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000578496",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[폴로 남성] 26년 F/W 변하지 않는 클래식",
+      "title": "[폴로 남성] 26 F/W 변하지 않는 클래식",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 센텀시티점 · 6F 본매장",
       "period": "12.2(수) ~ 12.31(목)",
@@ -4372,14 +6004,14 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576750",
+      "id": "lotte-SNM00000000000579840",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[폴햄·와키윌리] 26 F/W 아우터 페스타",
+      "title": "[폴로랄프로렌] 26FW 백팩 신상 출시!",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 노원점 · 7F 이벤트홀",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576750&ch=shopnow",
+      "location": "프리미엄 아울렛 기흥점 · B2F 본매장",
+      "period": "12.9(수) ~ 12.27(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579840&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4414,28 +6046,42 @@
       ]
     },
     {
-      "id": "lotte-SNM00000000000576397",
+      "id": "lotte-SNM00000000000565872",
       "brand": "lotte",
       "category": "shopping",
-      "title": "[해외명품/동우모피] 겨울 아우터 대전",
+      "title": "[한섬] 해외패션 스페셜 위크",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 건대스타시티점 · 1F 팝업스튜디오",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576397&ch=shopnow",
+      "location": "프리미엄 아울렛 기흥점 · 브랜드별 본매장",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000565872&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "lotte-SNM00000000000577050",
+      "id": "lotte-SNM00000000000579428",
       "brand": "lotte",
       "category": "shopping",
-      "title": "겨울. 패션을 입다. [남성｜란제리｜슈즈]",
+      "title": "[헤지스/닥스종합관] 아우터 대전",
       "summary": "롯데백화점 공식 행사",
-      "location": "백화점 중동점 · 5F 점행사장",
-      "period": "12.4(금) ~ 12.10(목)",
-      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577050&ch=shopnow",
+      "location": "프리미엄 아울렛 파주점 · 패션빌 1F 이벤트홀 (사만사타바사 매장 옆)",
+      "period": "12.10(목) ~ 12.16(수)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579428&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000580086",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "무브스포츠 가성비 운동복 대전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "아울렛 청주점 · 3F 본매장 무브스포츠 043-717-2562",
+      "period": "26.12.9(수) ~ 27.1.31(일)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000580086&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4450,6 +6096,34 @@
       "location": "백화점 일산점 · 4F 행사장",
       "period": "12.4(금) ~ 12.10(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576612&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000570837",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "품격있는 겨울의 완성, [진도모피] 특별전",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 대전점 · 4F 이벤트홀",
+      "period": "12.11(금) ~ 12.14(월)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000570837&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-SNM00000000000579621",
+      "brand": "lotte",
+      "category": "shopping",
+      "title": "프리미엄 패딩 맥케이지 Pop-Up",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 동탄점 · 2F 디디에두보 앞 행사장",
+      "period": "12.11(금) ~ 12.17(목)",
+      "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000579621&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4473,7 +6147,7 @@
       "id": "lotte-SNM00000000000578645",
       "brand": "lotte",
       "category": "shopping",
-      "title": "📍2F [베네통ㅣ시슬리] 26 F/W Season off",
+      "title": "📍2F [베네통/시슬리] 26 F/W Season Off",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 중동점 · 2F 본매장",
       "period": "12.4(금) ~",
@@ -7745,7 +9419,7 @@
       "id": "lotte-SNM00000000000578463",
       "brand": "lotte",
       "category": "discount",
-      "title": "[벨리타앤보이즈] UP TO 20~40%",
+      "title": "[벨리타앤보이즈] Up To 20~40%",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 부산본점 · B1 점행사장",
       "period": "12.4(금) ~ 12.10(목)",
