@@ -1,26 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T11:11:30Z",
+  "updatedAt": "2026-12-13T09:07:43Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-12T11:11:30Z",
+      "checkedAt": "2026-12-13T09:07:43Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
       "fashionCount": 170
     },
     "lotte": {
       "ok": true,
       "count": 43,
-      "checkedAt": "2026-12-12T11:11:30Z",
+      "checkedAt": "2026-12-13T09:07:43Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
       "fashionCount": 328
     },
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-12T11:11:30Z",
+      "checkedAt": "2026-12-13T09:07:43Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -1616,20 +1616,6 @@
       ]
     },
     {
-      "id": "hyundai-E4302612519631",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "한섬 아우터 위크 프로모션",
-      "summary": "현대백화점 중동점 공식 쇼핑뉴스",
-      "location": "중동점 · 본매장",
-      "period": "2026.12.04 ~ 2026.12.13",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4302612519631&category=event&page=1&branchCd=B00143000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/31/944eb66a-d6c1-40a5-8957-ffaa9afdd0cb.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "hyundai-E4102612520186",
       "brand": "hyundai",
       "category": "discount",
@@ -1638,6 +1624,20 @@
       "location": "미아점 · 본매장",
       "period": "2026.12.04 ~ 2026.12.13",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4102612520186&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/31/944eb66a-d6c1-40a5-8957-ffaa9afdd0cb.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4302612519631",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "한섬 아우터 위크 프로모션",
+      "summary": "현대백화점 중동점 공식 쇼핑뉴스",
+      "location": "중동점 · 본매장",
+      "period": "2026.12.04 ~ 2026.12.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4302612519631&category=event&page=1&branchCd=B00143000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/31/944eb66a-d6c1-40a5-8957-ffaa9afdd0cb.jpg",
       "topics": [
         "fashion"
@@ -2980,7 +2980,7 @@
       "title": "[브룩스브라더스] 26 F/W 30% 시즌오프",
       "summary": "롯데백화점 공식 행사",
       "location": "백화점 청량리점 · 백화점 · 5F 본매장",
-      "period": "12.1(화) ~",
+      "period": "1.2(토) ~",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000576535&ch=shopnow",
       "imageUrl": "",
       "topics": [
@@ -3464,20 +3464,6 @@
       ]
     },
     {
-      "id": "lotte-THK00000000000127537",
-      "brand": "lotte",
-      "category": "discount",
-      "title": "[여성패션] 10% 사은",
-      "summary": "롯데백화점 공식 행사",
-      "location": "백화점 중동점 · 모바일 참여",
-      "period": "12.11(금) ~ 12.13(일)",
-      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127537&ch=shopnow",
-      "imageUrl": "",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "lotte-THK00000000000127821",
       "brand": "lotte",
       "category": "discount",
@@ -3486,6 +3472,20 @@
       "location": "백화점 상인점 · 모바일 참여",
       "period": "12.11(금) ~ 12.13(일)",
       "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127821&ch=shopnow",
+      "imageUrl": "",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "lotte-THK00000000000127537",
+      "brand": "lotte",
+      "category": "discount",
+      "title": "[여성패션] 10% 사은",
+      "summary": "롯데백화점 공식 행사",
+      "location": "백화점 중동점 · 모바일 참여",
+      "period": "12.11(금) ~ 12.13(일)",
+      "sourceUrl": "https://www.lotteshopping.com/thku/thkuDetail?thkuNo=THK00000000000127537&ch=shopnow",
       "imageUrl": "",
       "topics": [
         "fashion"
@@ -4388,20 +4388,6 @@
       ]
     },
     {
-      "id": "hyundai-E4802612520201",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "FOURM LOUNGE 홀리데이 기프트 니트 쇼핑 가이드",
-      "summary": "현대백화점 판교점 공식 쇼핑뉴스",
-      "location": "판교점 · 해당 매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4802612520201&category=event&page=1&branchCd=B00148000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/08/f88aef8f-3e11-4f80-86a0-d32f21e8e51a.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "hyundai-E4202612520180",
       "brand": "hyundai",
       "category": "shopping",
@@ -4410,6 +4396,20 @@
       "location": "목동점 · 해당 매장",
       "period": "",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4202612520180&category=event&page=1&branchCd=B00142000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/08/f88aef8f-3e11-4f80-86a0-d32f21e8e51a.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E4802612520201",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "FOURM LOUNGE 홀리데이 기프트 니트 쇼핑 가이드",
+      "summary": "현대백화점 판교점 공식 쇼핑뉴스",
+      "location": "판교점 · 해당 매장",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4802612520201&category=event&page=1&branchCd=B00148000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/08/f88aef8f-3e11-4f80-86a0-d32f21e8e51a.jpg",
       "topics": [
         "fashion"
