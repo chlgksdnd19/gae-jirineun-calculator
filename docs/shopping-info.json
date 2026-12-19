@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T00:34:32Z",
+  "updatedAt": "2026-12-19T23:53:58Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 7,
-      "checkedAt": "2026-12-19T00:34:32Z",
+      "checkedAt": "2026-12-19T23:53:58Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
       "fashionCount": 159
     },
     "lotte": {
       "ok": false,
       "count": 280,
-      "checkedAt": "2026-12-19T00:34:32Z",
+      "checkedAt": "2026-12-19T23:53:58Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 247,
@@ -22,7 +22,7 @@
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-19T00:34:32Z",
+      "checkedAt": "2026-12-19T23:53:58Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -100,21 +100,6 @@
       "period": "2026.12.10 ~ 2026.12.20",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612521245&category=event&page=1&branchCd=B00177000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/07/a39b7648-9d4d-418d-8fde-f6c88b0e9dd0.jpg",
-      "topics": [
-        "fashion",
-        "nike"
-      ]
-    },
-    {
-      "id": "hyundai-E1102612521413",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "나이키 팩토리 스토어 SPECIAL PROMOTION",
-      "summary": "아이더 겨울 상품 특가전 최대 70% 할인 · 네파 겨울 상품 특가전 최대 70% 할인",
-      "location": "현대아울렛 대전점",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612521413&category=event&page=1&branchCd=B00177000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/16/274ea558-afc2-4181-b5d3-b4d2130eef9c.jpg",
       "topics": [
         "fashion",
         "nike"
@@ -659,6 +644,21 @@
       "topics": [
         "fashion",
         "adidas"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612521413",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "나이키 팩토리 스토어 SPECIAL PROMOTION",
+      "summary": "현대백화점 현대아울렛 김포점 공식 쇼핑뉴스",
+      "location": "현대아울렛 김포점",
+      "period": "",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612521413&category=event&page=1&branchCd=B00172000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/16/274ea558-afc2-4181-b5d3-b4d2130eef9c.jpg",
+      "topics": [
+        "fashion",
+        "nike"
       ]
     },
     {
