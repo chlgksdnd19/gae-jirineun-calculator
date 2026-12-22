@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:25:20Z",
+  "updatedAt": "2026-12-22T02:41:51Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-21T00:25:20Z",
+      "checkedAt": "2026-12-22T02:41:51Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
       "fashionCount": 130
     },
     "lotte": {
       "ok": false,
       "count": 280,
-      "checkedAt": "2026-12-21T00:25:20Z",
+      "checkedAt": "2026-12-22T02:41:51Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 247,
@@ -22,7 +22,7 @@
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-21T00:25:20Z",
+      "checkedAt": "2026-12-22T02:41:51Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -80,7 +80,7 @@
       "brand": "hyundai",
       "category": "discount",
       "title": "나이키스윔 전품목 10% 할인",
-      "summary": "여성캐주얼 겨울 상품 최대 80% OFF · 여성패션 겨울 상품 최대 80% OFF",
+      "summary": "현대백화점 현대아울렛 대구점 공식 쇼핑뉴스",
       "location": "현대아울렛 대구점 · 해당 매장",
       "period": "2026.12.17 ~ 2026.12.23",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7602612521061&category=event&page=1&branchCd=B00176000",
@@ -110,7 +110,7 @@
       "brand": "hyundai",
       "category": "discount",
       "title": "아디다스 팩토리 12월 프로모션",
-      "summary": "현대백화점 현대아울렛 가산점 공식 쇼핑뉴스",
+      "summary": "2개 제품 구매 시 30% 추가 할인 · '아디다스팩토리' 매장에서 상시 30~50% 할인된 합리적인 가격으로 더 많은 상품을 할인 혜택과 함께 만나보세요.",
       "location": "현대아울렛 가산점 · 지하 1층 본매장",
       "period": "2026.12.18 ~ 2027.01.07",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102612520716&category=event&page=1&branchCd=B00171000",
@@ -8604,7 +8604,7 @@
       "title": "현대식품관 쇼핑백 운영 기준 변경 안내",
       "summary": "현대백화점 공식 이벤트",
       "location": "현대백화점 전점",
-      "period": "2026.03.05 ~ 2026.12.31",
+      "period": "2026.03.05 ~ 2027.06.30",
       "sourceUrl": "https://ehyundai.com/newPortal/EV/EV000003_14_V.do?eventNo=35997&eventCd=B0349900&list_page=&search=&keyword=&eventSearch=&eventSearchDep=&imgLink=/attachfiles/event/4f3f1dd5333a48f8ab03df78639580da.png",
       "imageUrl": "https://ehyundai.com/attachfiles/event/4f3f1dd5333a48f8ab03df78639580da.png"
     },
