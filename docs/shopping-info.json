@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T01:23:01Z",
+  "updatedAt": "2026-12-26T01:14:39Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-25T01:23:01Z",
+      "checkedAt": "2026-12-26T01:14:39Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
       "fashionCount": 133
     },
     "lotte": {
       "ok": false,
       "count": 280,
-      "checkedAt": "2026-12-25T01:23:01Z",
+      "checkedAt": "2026-12-26T01:14:39Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 247,
@@ -22,7 +22,7 @@
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-25T01:23:01Z",
+      "checkedAt": "2026-12-26T01:14:39Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -181,21 +181,6 @@
       ]
     },
     {
-      "id": "hyundai-E1102612522267",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "아디다스 대전 최대 70% 할인",
-      "summary": "아디다스의 인기 상품을 초특가로 만나보세요! · 아디다스 대전 최대 70% 할인",
-      "location": "천호점 · 지하1층 대행사장",
-      "period": "2026.12.25 ~ 2026.12.27",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612522267&category=event&page=1&branchCd=B00126000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/23/995e9e8b-f898-422a-968f-4cae4ae884a0.png",
-      "topics": [
-        "fashion",
-        "adidas"
-      ]
-    },
-    {
       "id": "hyundai-E1102612522271",
       "brand": "hyundai",
       "category": "discount",
@@ -205,6 +190,21 @@
       "period": "2026.12.25 ~ 2026.12.27",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612522271&category=event&page=1&branchCd=B00127000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202502/22/c8404c6d-8e96-4fb3-9c31-062eb97c1bab_02.png",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612522267",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "아디다스 대전 최대 70% 할인",
+      "summary": "아디다스의 인기 상품을 초특가로 만나보세요! · 아디다스 대전 최대 70% 할인",
+      "location": "천호점 · 지하1층 대행사장",
+      "period": "2026.12.25 ~ 2026.12.27",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612522267&category=event&page=1&branchCd=B00126000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/23/995e9e8b-f898-422a-968f-4cae4ae884a0.png",
       "topics": [
         "fashion",
         "adidas"
