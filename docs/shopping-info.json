@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T01:14:39Z",
+  "updatedAt": "2026-12-27T00:52:41Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-26T01:14:39Z",
+      "checkedAt": "2026-12-27T00:52:41Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
       "fashionCount": 133
     },
     "lotte": {
       "ok": false,
       "count": 280,
-      "checkedAt": "2026-12-26T01:14:39Z",
+      "checkedAt": "2026-12-27T00:52:41Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
-      "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
+      "message": "공식 페이지에서 행사 카드를 찾지 못했습니다",
       "fashionCount": 247,
       "fashionMessage": "지점별 패션 쇼핑뉴스를 찾지 못했습니다"
     },
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-26T01:14:39Z",
+      "checkedAt": "2026-12-27T00:52:41Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
