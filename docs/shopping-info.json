@@ -1,28 +1,28 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T01:14:27Z",
+  "updatedAt": "2026-12-29T03:43:25Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-28T01:14:27Z",
+      "checkedAt": "2026-12-29T03:43:25Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
-      "fashionCount": 98
+      "fashionCount": 97
     },
     "lotte": {
       "ok": false,
       "count": 280,
-      "checkedAt": "2026-12-28T01:14:27Z",
+      "checkedAt": "2026-12-29T03:43:25Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
-      "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
+      "message": "공식 페이지에서 행사 카드를 찾지 못했습니다",
       "fashionCount": 247,
       "fashionMessage": "지점별 패션 쇼핑뉴스를 찾지 못했습니다"
     },
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-28T01:14:27Z",
+      "checkedAt": "2026-12-29T03:43:25Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -35,7 +35,7 @@
       "brand": "hyundai",
       "category": "discount",
       "title": "[ 아디다스 오리지널 ] 스페셜 프로모션",
-      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "summary": "2개 구매시 추가 30% 할인 · [ 아디다스 팩토리 ] 최대 30% 추가 할인",
       "location": "현대아울렛 SPACE1 · 아디다스 오리지널",
       "period": "2026.12.10 ~ 2026.01.07",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612522284&category=event&page=1&branchCd=B00178000",
@@ -130,21 +130,6 @@
       "period": "2026.12.25 ~ 2027.01.07",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102612522153&category=event&page=1&branchCd=B00171000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202604/12/cb978ce7-6d4c-474d-9948-a5887c6273da.png",
-      "topics": [
-        "fashion",
-        "adidas"
-      ]
-    },
-    {
-      "id": "hyundai-E7102612522157",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "아디다스 팩토리 베스트 아이템전",
-      "summary": "[ 아디다스 팩토리 ] 최대 30% 추가 할인 · [ 아디다스 오리지널 ] 스페셜 프로모션",
-      "location": "현대아울렛 가산점 · 지하 1층 본매장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102612522157&category=event&page=1&branchCd=B00171000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/23/72b67bfc-1d7e-45ca-a63d-ef973c218166_02.jpg",
       "topics": [
         "fashion",
         "adidas"
@@ -611,6 +596,21 @@
       "period": "26.12.1(화) ~ 27.1.7(목)",
       "sourceUrl": "https://www.lotteshopping.com/shpgnews/shpgnewsDetail?shpgNewsNo=SNM00000000000577017&ch=shopnow",
       "imageUrl": "",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
+      "id": "hyundai-E7102612522157",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "아디다스 팩토리 베스트 아이템전",
+      "summary": "현대백화점 현대아울렛 가산점 공식 쇼핑뉴스",
+      "location": "현대아울렛 가산점 · 지하 1층 본매장",
+      "period": "2026.12.25 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102612522157&category=event&page=1&branchCd=B00171000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/23/72b67bfc-1d7e-45ca-a63d-ef973c218166_02.jpg",
       "topics": [
         "fashion",
         "adidas"
@@ -3527,20 +3527,6 @@
       "period": "2026.12.25 ~ 2026.12.31",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7202612522358&category=event&page=1&branchCd=B00172000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202608/20/6c33b768-1032-4588-8b7d-751cfce8ec56_02.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4102612522818",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "프리미엄 아우터 제안 페트레이/노비스/무스너클",
-      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
-      "location": "미아점 · 본매장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4102612522818&category=event&page=1&branchCd=B00141000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202611/10/316051b6-1ee0-4908-ae08-613592b5f448.jpg",
       "topics": [
         "fashion"
       ]
