@@ -1,19 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:53:11Z",
+  "updatedAt": "2026-12-31T01:44:07Z",
   "sourceNotice": "롯데·현대·신세계 공식 쇼핑뉴스를 매일 확인합니다. 각 카드를 눌러 지점·기간·제외 품목 등 최종 조건을 확인하세요.",
   "sources": {
     "hyundai": {
       "ok": true,
       "count": 6,
-      "checkedAt": "2026-12-30T01:53:11Z",
+      "checkedAt": "2026-12-31T01:44:07Z",
       "url": "https://ehyundai.com/newPortal/EV/EV000001_L.do?page=1",
-      "fashionCount": 96
+      "fashionCount": 105
     },
     "lotte": {
       "ok": false,
       "count": 280,
-      "checkedAt": "2026-12-30T01:53:11Z",
+      "checkedAt": "2026-12-31T01:44:07Z",
       "url": "https://www.lotteshopping.com/shopnow/cntsList?cstrCd=0005",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 247,
@@ -22,7 +22,7 @@
     "shinsegae": {
       "ok": false,
       "count": 232,
-      "checkedAt": "2026-12-30T01:53:11Z",
+      "checkedAt": "2026-12-31T01:44:07Z",
       "url": "https://deptmapp.shinsegae.com/shopping/event/list.do",
       "message": "Command '['curl', '--location', '--compressed', '--fail', '--silent', '--show-error', '--max-time', '35', '--user-agent', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 Chrome/126.0.0.0 Safari/537.36', '--header', 'Acce",
       "fashionCount": 228,
@@ -31,11 +31,26 @@
   },
   "items": [
     {
+      "id": "hyundai-E7302612523651",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "NIKE 런닝화 40% 할인",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 해당 매장",
+      "period": "2027.01.01 ~ 2027.01.10",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523651&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/19/55c2f0e6-95c2-4a69-b727-259e19a8cff2_02.jpg",
+      "topics": [
+        "fashion",
+        "nike"
+      ]
+    },
+    {
       "id": "hyundai-E7802612522284",
       "brand": "hyundai",
       "category": "discount",
       "title": "[ 아디다스 오리지널 ] 스페셜 프로모션",
-      "summary": "현대백화점 현대아울렛 SPACE1 공식 쇼핑뉴스",
+      "summary": "2개 구매시 추가 30% 할인 · [ 아디다스 팩토리 ] 최대 30% 추가 할인",
       "location": "현대아울렛 SPACE1 · 아디다스 오리지널",
       "period": "2026.12.10 ~ 2026.01.07",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7802612522284&category=event&page=1&branchCd=B00178000",
@@ -61,15 +76,15 @@
       ]
     },
     {
-      "id": "hyundai-E1102612522274",
+      "id": "hyundai-E7502612523291",
       "brand": "hyundai",
       "category": "discount",
-      "title": "나이키 대전 전 품목 50%",
-      "summary": "목동점 스포츠 브랜드 연말 할인 혜택 · 나이키 대전 전 품목 50%",
-      "location": "미아점 · 지하1층 대행사장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612522274&category=event&page=1&branchCd=B00141000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/19/595943a3-48f7-4ab7-8657-11898895097e.jpg",
+      "title": "[OPENING SOON] 나이키 특가 상품전",
+      "summary": "목동점 스포츠 브랜드 연말 할인 혜택 · 2027년 첫 나이키 특가전 최대 50% 세일",
+      "location": "현대아울렛 가든파이브점 · 대행사장",
+      "period": "2027.01.08 ~ 2027.01.12",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612523291&category=event&page=1&branchCd=B00175000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/19/55c2f0e6-95c2-4a69-b727-259e19a8cff2_02.jpg",
       "topics": [
         "fashion",
         "nike"
@@ -106,14 +121,14 @@
       ]
     },
     {
-      "id": "hyundai-E4102612522555",
+      "id": "hyundai-E4102612523921",
       "brand": "hyundai",
       "category": "discount",
       "title": "아디다스 아우터 30% 할인",
       "summary": "30% 할인 · 퍼포먼스 의류 30% 할인",
       "location": "미아점 · 6층 본매장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4102612522555&category=event&page=1&branchCd=B00141000",
+      "period": "2026.12.31 ~ 2027.01.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4102612523921&category=event&page=1&branchCd=B00141000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/9265e3f7-d72e-43c1-a264-9f9f5640aa40.jpg",
       "topics": [
         "fashion",
@@ -130,21 +145,6 @@
       "period": "2026.12.25 ~ 2027.01.07",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102612522153&category=event&page=1&branchCd=B00171000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202604/12/cb978ce7-6d4c-474d-9948-a5887c6273da.png",
-      "topics": [
-        "fashion",
-        "adidas"
-      ]
-    },
-    {
-      "id": "hyundai-E7102612522157",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "아디다스 팩토리 베스트 아이템전",
-      "summary": "[ 아디다스 팩토리 ] 최대 30% 추가 할인 · [ 아디다스 오리지널 ] 스페셜 프로모션",
-      "location": "현대아울렛 가산점 · 지하 1층 본매장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102612522157&category=event&page=1&branchCd=B00171000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/23/72b67bfc-1d7e-45ca-a63d-ef973c218166_02.jpg",
       "topics": [
         "fashion",
         "adidas"
@@ -617,6 +617,21 @@
       ]
     },
     {
+      "id": "hyundai-E7102612522157",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "아디다스 팩토리 베스트 아이템전",
+      "summary": "현대백화점 현대아울렛 가산점 공식 쇼핑뉴스",
+      "location": "현대아울렛 가산점 · 지하 1층 본매장",
+      "period": "2026.12.25 ~ 2026.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7102612522157&category=event&page=1&branchCd=B00171000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/23/72b67bfc-1d7e-45ca-a63d-ef973c218166_02.jpg",
+      "topics": [
+        "fashion",
+        "adidas"
+      ]
+    },
+    {
       "id": "lotte-SNM00000000000579243",
       "brand": "lotte",
       "category": "shopping",
@@ -676,29 +691,29 @@
       ]
     },
     {
-      "id": "hyundai-E1102612522366",
+      "id": "hyundai-E1102612523590",
       "brand": "hyundai",
       "category": "discount",
-      "title": "K2 & 웨스트우드 아우터 최대 70% 특가전",
+      "title": "F/W 남성패션 특가전",
       "summary": "현대백화점 미아점 공식 쇼핑뉴스",
       "location": "미아점 · 5층 행사장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612522366&category=event&page=1&branchCd=B00141000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/0513edfd-758b-4b7e-a5ee-fa641bfe660f_02.jpg",
+      "period": "2027.01.02 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523590&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/16/00d3d425-268a-4d9c-81af-bf49e5c60c55.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E1102612522360",
+      "id": "hyundai-E7302612523414",
       "brand": "hyundai",
       "category": "discount",
-      "title": "K2ㅣ네파 겨울 아우터 최대 60% 특가전",
-      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
-      "location": "신촌점 · 본관 8층 행사장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612522360&category=event&page=1&branchCd=B00127000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/0513edfd-758b-4b7e-a5ee-fa641bfe660f_02.jpg",
+      "title": "NEW YEAR FUR SALE - 동우모피",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 후문 앞 행사장",
+      "period": "2027.01.08 ~ 2027.01.14",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523414&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202512/30/1e12d8c8-072b-4558-862c-ad75716b17e6.jpg",
       "topics": [
         "fashion"
       ]
@@ -783,6 +798,20 @@
       "period": "2026.12.24",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4602612522234&category=event&page=1&branchCd=B00146000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/15/e89451e1-7f69-4c66-8588-798faf4cb875.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612524021",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "[Coming Soon] 디자이너 & 모피 새해 특가전",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2027.01.11 ~ 2027.01.14",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612524021&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/30/5fa73ed5-e934-493b-bc9a-007ca1f26119.jpg",
       "topics": [
         "fashion"
       ]
@@ -886,6 +915,20 @@
       ]
     },
     {
+      "id": "hyundai-E2702612523532",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "남성 트래디셔널 & 남성 캐주얼 FW 시즌오프",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 해당 매장",
+      "period": "2027.01.02",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612523532&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/26/2407d02a-6d9b-4c2e-a5be-c542537fc9bf_02.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E7202612522074",
       "brand": "hyundai",
       "category": "discount",
@@ -895,20 +938,6 @@
       "period": "2026.12.24 ~ 2026.12.31",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7202612522074&category=event&page=1&branchCd=B00172000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202609/20/ab40380a-b3c2-430f-812c-c8246f8d93f8.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7502612520944",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "디스커버리 겨울 아우터 BIG SALE",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 본매장",
-      "period": "2026.12.17 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612520944&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/11/fc533b07-dc42-4edd-a401-d113562a86ea.jpg",
       "topics": [
         "fashion"
       ]
@@ -942,6 +971,20 @@
       ]
     },
     {
+      "id": "hyundai-E7302612522978",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "박홍근홈패션 인기상품 & 스크래치상품 특가전",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 대행사장",
+      "period": "2027.01.01 ~ 2027.01.08",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612522978&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/24/5cabaa01-6d35-4079-8e3c-33ead963a9ce.jfif",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
       "id": "hyundai-E4302612522529",
       "brand": "hyundai",
       "category": "discount",
@@ -965,6 +1008,34 @@
       "period": "2026.12.25 ~ 2026.12.31",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7702612522570&category=event&page=1&branchCd=B00177000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/1514ffd5-0fd8-4312-ad0b-5535553603cb.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612523542",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "신년맞이 여성패션 특가전 ①",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2027.01.04 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523542&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/10/fb84ec56-3280-4c66-86ab-f67679c607df.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612523690",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "신년맞이 여성패션 특가전 ②",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2027.01.04 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523690&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/10/fb84ec56-3280-4c66-86ab-f67679c607df.jpg",
       "topics": [
         "fashion"
       ]
@@ -1012,29 +1083,57 @@
       ]
     },
     {
-      "id": "hyundai-E7302612522408",
+      "id": "hyundai-E7502612523906",
       "brand": "hyundai",
       "category": "discount",
-      "title": "영 컨템 패션 특가전 - 시스티나",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 대행사장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612522408&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/16/cd922672-ef68-4c2d-b290-876f96015e56.jpg",
+      "title": "여성캐주얼 특가 제안 UP TO 70% OFF",
+      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
+      "location": "현대아울렛 가든파이브점 · 아울렛관 1층 대행사장",
+      "period": "2027.01.04 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612523906&category=event&page=1&branchCd=B00175000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/21/1514ffd5-0fd8-4312-ad0b-5535553603cb.jpg",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E7302612522409",
+      "id": "hyundai-E1102612523569",
       "brand": "hyundai",
       "category": "discount",
-      "title": "영 패션 특가전 - 브루 & 쥬디",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 대행사장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612522409&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202610/26/8e5de354-71f7-4d6a-b088-5d8773dbf06a.jpg",
+      "title": "여성패션 겨울 상품 최대 80% OFF",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 5층 행사장",
+      "period": "2027.01.02 ~ 2027.01.03",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523569&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/10/fb84ec56-3280-4c66-86ab-f67679c607df.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2702612522833",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "온로베 코트 할인 프로모션",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 행사장",
+      "period": "2026.12.25 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612522833&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202609/26/0820740a-66e9-4400-87bc-1995c9b7c6b2.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612523473",
+      "brand": "hyundai",
+      "category": "discount",
+      "title": "젝시믹스 & 스케쳐스 F/W 상품 할인전",
+      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
+      "location": "미아점 · 지하1층 대행사장",
+      "period": "2027.01.02 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523473&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/28/b69196d6-1795-4acc-b2cf-29b8ab100c30.jpg",
       "topics": [
         "fashion"
       ]
@@ -1049,20 +1148,6 @@
       "period": "2026.12.24 ~ 2026.12.31",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4202612522313&category=event&page=1&branchCd=B00142000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/21/023fb07c-9703-425a-98e7-9be012e2f2fe.jfif",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7302612522174",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "케네스레이디 F/W 상품 70% 할인",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 행사장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612522174&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/23/cec72c0e-efc3-44a5-af6b-ca3e9508147f_02.jpg",
       "topics": [
         "fashion"
       ]
@@ -1119,20 +1204,6 @@
       "period": "2026.12.17 ~ 2026.12.31",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7402612521067&category=event&page=1&branchCd=B00174000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/14/8c5a1771-fa2e-4a76-bb5a-c3200a1b60ee.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7502612522159",
-      "brand": "hyundai",
-      "category": "discount",
-      "title": "폴햄키즈/모이모키 겨울의류 특가전 UP TO 50% OFF",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 몰관 4층 행사장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612522159&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/20/5c6fe588-1375-4dd8-b731-07592f1fdb71.jpg",
       "topics": [
         "fashion"
       ]
@@ -2846,29 +2917,57 @@
       ]
     },
     {
-      "id": "hyundai-E2702612522441",
+      "id": "hyundai-E2702612523518",
       "brand": "hyundai",
       "category": "shopping",
       "title": "NEW START! 신학기 책가방 추천",
       "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
       "location": "신촌점 · 각 해당 매장",
-      "period": "2026.12.24 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612522441&category=event&page=1&branchCd=B00127000",
+      "period": "2026.12.31 ~ 2027.01.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612523518&category=event&page=1&branchCd=B00127000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/07/496fee2e-ec56-411b-b712-7ecaa2167540_02.png",
       "topics": [
         "fashion"
       ]
     },
     {
-      "id": "hyundai-E2702612522436",
+      "id": "hyundai-E2702612523515",
       "brand": "hyundai",
       "category": "shopping",
       "title": "NEW START! 신학기 책가방 추천",
       "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
       "location": "신촌점 · 각 해당 매장",
-      "period": "2026.12.24 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612522436&category=event&page=1&branchCd=B00127000",
+      "period": "2026.12.31 ~ 2027.01.13",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612523515&category=event&page=1&branchCd=B00127000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/07/496fee2e-ec56-411b-b712-7ecaa2167540_02.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612523486",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "NEW YEAR SPECIAL 아웃도어 클리어런스",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2027.01.01 ~ 2027.01.03",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523486&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/01/2fb75ab5-9380-4e2d-b5e5-3caf5bd65710_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612523452",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "NEW YEAR SPECIAL 아웃도어 클리어런스",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 본관 지하2층 대행사장",
+      "period": "2027.01.01 ~ 2027.01.03",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523452&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/23/4eb28167-996d-4108-8adb-2e9224893716.jpg",
       "topics": [
         "fashion"
       ]
@@ -2902,15 +3001,15 @@
       ]
     },
     {
-      "id": "hyundai-E7302612522179",
+      "id": "hyundai-E7302612523349",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "SJSJ 겨울 패션 아이템 제안",
+      "title": "RED YEAR, RED WEAR - 란제리 기프트 제안",
       "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
       "location": "현대아울렛 동대문점 · 해당 매장",
-      "period": "2026.12.25 ~ 2026.12.27",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612522179&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/03/1a47f1e7-4cb7-463b-b769-a1d76e746a83.jpg",
+      "period": "2027.01.01 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523349&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202605/26/848dcc36-f17f-452e-b292-dcea0f702b43.jpg",
       "topics": [
         "fashion"
       ]
@@ -3182,15 +3281,15 @@
       ]
     },
     {
-      "id": "hyundai-E7302612522254",
+      "id": "hyundai-E7302612523445",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "따뜻한 겨울 남성 패션 제안 - 지오지아",
+      "title": "디스커버리 아우터 클리어런스",
       "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 해당 매장",
-      "period": "2026.12.25 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612522254&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/16/00d3d425-268a-4d9c-81af-bf49e5c60c55.jpg",
+      "location": "현대아울렛 동대문점 · 동현아스퀘어",
+      "period": "2027.01.01 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523445&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/11/fc533b07-dc42-4edd-a401-d113562a86ea.jpg",
       "topics": [
         "fashion"
       ]
@@ -3224,48 +3323,6 @@
       ]
     },
     {
-      "id": "hyundai-E7502612521921",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "메리 아우터 페스타 SPECIAL ITEM",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612521921&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/24/74cbaa1c-2ec8-42ae-b6dd-98d5c2ad4f21.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7502612521920",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "메리 아우터 페스타 SPECIAL ITEM",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612521920&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/24/7707c33b-b18d-460e-8f0c-282ea62922ca.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E7502612521916",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "메리 아우터 페스타 SPECIAL ITEM",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502612521916&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/24/5137c3c3-13e9-4f60-8644-cb9acbf1d4e9.jpg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
       "id": "hyundai-E7202612522736",
       "brand": "hyundai",
       "category": "shopping",
@@ -3280,15 +3337,71 @@
       ]
     },
     {
-      "id": "hyundai-E7502611518003",
+      "id": "hyundai-E7302612523168",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "미샤 F/W SEASON OFF",
-      "summary": "현대백화점 현대아울렛 가든파이브점 공식 쇼핑뉴스",
-      "location": "현대아울렛 가든파이브점 · 아울렛관 2층 해당 매장",
-      "period": "",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7502611518003&category=event&page=1&branchCd=B00175000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/28/438c9742-9c2b-484b-ab5d-5ad9e22596c0_02.jpg",
+      "title": "새해, Men's 패션 제안 - 본(BON)",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 해당 매장",
+      "period": "2027.01.01 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523168&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/13/20b4b263-ed35-4786-9096-976f2b475c9e.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7302612523184",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "새해, Men's 패션 제안 - 시스템옴므",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 해당 매장",
+      "period": "2027.01.01 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523184&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/07/e427e47c-53bd-48e7-8f66-a6472b935f14.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7302612523188",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "새해, Men's 패션 제안 - 에디션",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 해당 매장",
+      "period": "2027.01.01 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523188&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/22/e0bc954e-d3e1-4285-9fd1-33ba659abe1b.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7302612523187",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "새해, Men's 패션 제안 - 지오송지오",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 해당 매장",
+      "period": "2027.01.01 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523187&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/26/1c49ba0d-5447-4f4f-9d05-71ee914f0428_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E7302612523181",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "새해, Men's 패션 제안 - 타임옴므",
+      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
+      "location": "현대아울렛 동대문점 · 해당 매장",
+      "period": "2027.01.01 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612523181&category=event&page=1&branchCd=B00173000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/04/a680e084-358e-4db3-b6f4-92331f06a506_02.jpg",
       "topics": [
         "fashion"
       ]
@@ -3303,6 +3416,20 @@
       "period": "",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4702612522029&category=event&page=1&branchCd=B00147000",
       "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/20/159fc7a2-f894-40c3-8bbe-5fdc19bcb3b9_02.png",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E1102612523565",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "신년맞이 여성 아우터 추천 안지크 / 요하넥스",
+      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
+      "location": "미아점 · 지하 1층 대행사장",
+      "period": "2027.01.02 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523565&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202610/27/a239bb5b-c8b6-482e-8707-58fd1a93081c.jpg",
       "topics": [
         "fashion"
       ]
@@ -3350,15 +3477,29 @@
       ]
     },
     {
-      "id": "hyundai-E7302612522186",
+      "id": "hyundai-E1102612523689",
       "brand": "hyundai",
       "category": "shopping",
-      "title": "오즈세컨(O' 2nd) 겨울 패션 아이템 제안",
-      "summary": "현대백화점 현대아울렛 동대문점 공식 쇼핑뉴스",
-      "location": "현대아울렛 동대문점 · 해당 매장",
-      "period": "2026.12.25 ~ 2026.12.27",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E7302612522186&category=event&page=1&branchCd=B00173000",
-      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202611/03/36c38412-ec99-45b1-a65b-e186e8ca7955.jpg",
+      "title": "영패션 신년맞이 클리어런스",
+      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
+      "location": "미아점 · 지하 1층 대행사장",
+      "period": "2027.01.02 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E1102612523689&category=event&page=1&branchCd=B00141000",
+      "imageUrl": "https://imgprism.ehyundai.com/derivedImage/fileValue/202612/12/586428d7-717c-4d7d-8222-edff47842368_02.jpg",
+      "topics": [
+        "fashion"
+      ]
+    },
+    {
+      "id": "hyundai-E2702612524075",
+      "brand": "hyundai",
+      "category": "shopping",
+      "title": "온로베 코트 팝업 이벤트",
+      "summary": "현대백화점 신촌점 공식 쇼핑뉴스",
+      "location": "신촌점 · 행사장",
+      "period": "2026.12.25 ~ 2027.01.07",
+      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E2702612524075&category=event&page=1&branchCd=B00127000",
+      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202609/26/0820740a-66e9-4400-87bc-1995c9b7c6b2.png",
       "topics": [
         "fashion"
       ]
@@ -3443,20 +3584,6 @@
       "period": "2026.12.24 ~ 2026.12.31",
       "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4502612522693&category=event&page=1&branchCd=B00145000",
       "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/09/3347854b-5363-42d8-b055-931dc6e39cde.jpeg",
-      "topics": [
-        "fashion"
-      ]
-    },
-    {
-      "id": "hyundai-E4102612522718",
-      "brand": "hyundai",
-      "category": "shopping",
-      "title": "크리스마스 언더웨어 선물 상품 제안",
-      "summary": "현대백화점 미아점 공식 쇼핑뉴스",
-      "location": "미아점 · 해당 매장",
-      "period": "2026.12.24 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/SN/SN_0201000.do?evntCrdCd=E4102612522718&category=event&page=1&branchCd=B00141000",
-      "imageUrl": "https://imgprism.ehyundai.com/evntCrdInf/imgPath2/202612/23/5a05a00a-b773-4c76-979f-c2175b01a74c.jfif",
       "topics": [
         "fashion"
       ]
@@ -8118,9 +8245,9 @@
       "title": "현대백화점카드 친구추천 이벤트",
       "summary": "현대백화점 공식 이벤트",
       "location": "현대백화점 전점",
-      "period": "2026.01.01 ~ 2026.12.31",
-      "sourceUrl": "https://ehyundai.com/newPortal/EV/EV000003_14_V.do?eventNo=28317&eventCd=B0349900&list_page=&search=&keyword=&eventSearch=&eventSearchDep=&imgLink=/attachfiles/event/9b485170924c4a16aab600449825198e.png",
-      "imageUrl": "https://ehyundai.com/attachfiles/event/9b485170924c4a16aab600449825198e.png"
+      "period": "2026.01.01 ~ 2027.12.31",
+      "sourceUrl": "https://ehyundai.com/newPortal/EV/EV000003_14_V.do?eventNo=28317&eventCd=B0349900&list_page=&search=&keyword=&eventSearch=&eventSearchDep=&imgLink=/attachfiles/event/d9e2d9cc27e74246850b5719010b06e5.png",
+      "imageUrl": "https://ehyundai.com/attachfiles/event/d9e2d9cc27e74246850b5719010b06e5.png"
     },
     {
       "id": "hyundai-35997",
